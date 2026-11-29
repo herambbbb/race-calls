@@ -1,0 +1,723 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "round": 22,
+  "slug": "qatar-grand-prix",
+  "race_name": "Qatar Grand Prix",
+  "circuit_name": "Lusail International Circuit",
+  "race_start": "2026-11-29T16:00:00Z",
+  "kind": "live",
+  "status": "ok",
+  "made_at": "2026-11-29T02:13:07.759170Z",
+  "late": false,
+  "note": null,
+  "grid_provisional": true,
+  "drivers": [
+    {
+      "code": "RUS",
+      "name": "George Russell",
+      "number": 63,
+      "constructor": "Mercedes",
+      "constructor_id": "mercedes",
+      "grid": 1
+    },
+    {
+      "code": "ANT",
+      "name": "Andrea Kimi Antonelli",
+      "number": 12,
+      "constructor": "Mercedes",
+      "constructor_id": "mercedes",
+      "grid": 2
+    },
+    {
+      "code": "NOR",
+      "name": "Lando Norris",
+      "number": 1,
+      "constructor": "McLaren",
+      "constructor_id": "mclaren",
+      "grid": 3
+    },
+    {
+      "code": "PIA",
+      "name": "Oscar Piastri",
+      "number": 81,
+      "constructor": "McLaren",
+      "constructor_id": "mclaren",
+      "grid": 4
+    },
+    {
+      "code": "HAD",
+      "name": "Isack Hadjar",
+      "number": 6,
+      "constructor": "Red Bull",
+      "constructor_id": "red_bull",
+      "grid": 5
+    },
+    {
+      "code": "VER",
+      "name": "Max Verstappen",
+      "number": 3,
+      "constructor": "Red Bull",
+      "constructor_id": "red_bull",
+      "grid": 6
+    },
+    {
+      "code": "LEC",
+      "name": "Charles Leclerc",
+      "number": 16,
+      "constructor": "Ferrari",
+      "constructor_id": "ferrari",
+      "grid": 7
+    },
+    {
+      "code": "LIN",
+      "name": "Arvid Lindblad",
+      "number": 41,
+      "constructor": "RB F1 Team",
+      "constructor_id": "rb",
+      "grid": 8
+    },
+    {
+      "code": "HAM",
+      "name": "Lewis Hamilton",
+      "number": 44,
+      "constructor": "Ferrari",
+      "constructor_id": "ferrari",
+      "grid": 9
+    },
+    {
+      "code": "LAW",
+      "name": "Liam Lawson",
+      "number": 30,
+      "constructor": "RB F1 Team",
+      "constructor_id": "rb",
+      "grid": 10
+    },
+    {
+      "code": "BEA",
+      "name": "Oliver Bearman",
+      "number": 87,
+      "constructor": "Haas F1 Team",
+      "constructor_id": "haas",
+      "grid": 11
+    },
+    {
+      "code": "GAS",
+      "name": "Pierre Gasly",
+      "number": 10,
+      "constructor": "Alpine F1 Team",
+      "constructor_id": "alpine",
+      "grid": 12
+    },
+    {
+      "code": "BOR",
+      "name": "Gabriel Bortoleto",
+      "number": 5,
+      "constructor": "Audi",
+      "constructor_id": "audi",
+      "grid": 13
+    },
+    {
+      "code": "COL",
+      "name": "Franco Colapinto",
+      "number": 43,
+      "constructor": "Alpine F1 Team",
+      "constructor_id": "alpine",
+      "grid": 14
+    },
+    {
+      "code": "CAM",
+      "name": "Rafael Camara",
+      "number": 51,
+      "constructor": "Haas F1 Team",
+      "constructor_id": "haas",
+      "grid": 15
+    },
+    {
+      "code": "HUL",
+      "name": "Nico Hülkenberg",
+      "number": 27,
+      "constructor": "Audi",
+      "constructor_id": "audi",
+      "grid": 16
+    },
+    {
+      "code": "SAI",
+      "name": "Carlos Sainz",
+      "number": 55,
+      "constructor": "Williams",
+      "constructor_id": "williams",
+      "grid": 17
+    },
+    {
+      "code": "ALB",
+      "name": "Alexander Albon",
+      "number": 23,
+      "constructor": "Williams",
+      "constructor_id": "williams",
+      "grid": 18
+    },
+    {
+      "code": "ALO",
+      "name": "Fernando Alonso",
+      "number": 14,
+      "constructor": "Aston Martin",
+      "constructor_id": "aston_martin",
+      "grid": 19
+    },
+    {
+      "code": "STR",
+      "name": "Lance Stroll",
+      "number": 18,
+      "constructor": "Aston Martin",
+      "constructor_id": "aston_martin",
+      "grid": 20
+    },
+    {
+      "code": "BOT",
+      "name": "Valtteri Bottas",
+      "number": 77,
+      "constructor": "Cadillac F1 Team",
+      "constructor_id": "cadillac",
+      "grid": 21
+    },
+    {
+      "code": "PER",
+      "name": "Sergio Pérez",
+      "number": 11,
+      "constructor": "Cadillac F1 Team",
+      "constructor_id": "cadillac",
+      "grid": 22
+    }
+  ],
+  "snapshot_text": "Race: the Qatar Grand Prix, round 22 of 23 in the 2026 season, at Lusail International Circuit (Lusail, Qatar).\nThe race starts at 16:00 UTC on 29 November 2026, with 22 drivers on the grid.\nThe grid is provisional: it is the qualifying order, and grid penalties announced after qualifying are not included.\nThe 2026 season is the first under new technical rules, so the historical rates below come from 2014 to 2025 and are only a rough guide.\nThis circuit has held 4 championship races, most recently in 2025.\nQualifying was dry (air 22 C, track 26 C).\nConstructors' championship after round 21: 1st Mercedes 666 points; 2nd Ferrari 517 points; 3rd Red Bull 440 points; 4th McLaren 431 points; 5th RB F1 Team 114 points.\nPower units this season, over 21 races: Mercedes (8 cars) has 15 wins and 34 podiums; Red Bull Ford (4 cars) has 4 wins and 16 podiums; Ferrari (6 cars) has 2 wins and 13 podiums; Audi (2 cars) has 0 wins and 0 podiums; Honda (2 cars) has 0 wins and 0 podiums.\nSpeed-trap and sector rankings from qualifying are a rough proxy for straight-line speed and cornering; they are not aero measurements.\nFastest through the qualifying speed trap: Albon 338 km/h, Sainz 337 km/h, Gasly 328 km/h.\nThis circuit is classed as having high-speed corners and hot race conditions (this project's own classification). Earlier races this season at circuits sharing a trait: Japanese Grand Prix (high-speed corners), Miami Grand Prix (hot), Barcelona Grand Prix (high-speed corners), British Grand Prix (high-speed corners), Belgian Grand Prix (high-speed corners), Hungarian Grand Prix (hot), Bahrain Grand Prix in Malaysia (high-speed corners, hot), Singapore Grand Prix (hot), United States Grand Prix (high-speed corners).\n\nDrivers, in grid order:\nGeorge Russell (Mercedes) starts 1st; Russell set no qualifying lap time. Russell is 4th in the championship with 264 points, with 3 wins. Last 3 races: finished 9th in the Las Vegas Grand Prix; finished 4th in the Brazilian Grand Prix; finished 6th in the Mexico City Grand Prix. From 1st on the grid in 2014 to 2025, drivers finished in the top three 81% of the time and won 54% of the time (251 starts). In 2026, Russell has out-qualified teammate Antonelli in 9 of 21 qualifying sessions and finished ahead in 6 of 21 races. Russell's Mercedes uses a Mercedes power unit. In qualifying, Russell was joint 10th fastest through the speed trap (320 km/h) and ranked 1st, 1st and 2nd in sectors one, two and three. At those circuits, Russell finished 4th in the Japanese Grand Prix, finished 4th in the Miami Grand Prix, finished 2nd in the Barcelona Grand Prix, finished 2nd in the British Grand Prix, retired in the Belgian Grand Prix, finished 7th in the Hungarian Grand Prix, finished 20th in the Bahrain Grand Prix in Malaysia, finished 9th in the Singapore Grand Prix and finished 8th in the United States Grand Prix, averaging 7 in the 8 races finished.\nAndrea Kimi Antonelli (Mercedes) starts 2nd; Antonelli set no qualifying lap time. Antonelli is 1st in the championship with 402 points, with 9 wins. Last 3 races: finished 4th in the Las Vegas Grand Prix; finished 5th in the Brazilian Grand Prix; finished 3rd in the Mexico City Grand Prix. From 2nd on the grid in 2014 to 2025, drivers finished in the top three 72% of the time and won 24% of the time (250 starts). In 2026, Antonelli has out-qualified teammate Russell in 12 of 21 qualifying sessions and finished ahead in 15 of 21 races. Antonelli's Mercedes uses a Mercedes power unit. In qualifying, Antonelli was 9th fastest through the speed trap (321 km/h) and ranked 2nd, 4th and 1st in sectors one, two and three. At those circuits, Antonelli finished 1st in the Japanese Grand Prix, finished 1st in the Miami Grand Prix, finished 16th in the Barcelona Grand Prix, finished 15th in the British Grand Prix, finished 1st in the Belgian Grand Prix, finished 3rd in the Hungarian Grand Prix, finished 2nd in the Bahrain Grand Prix in Malaysia, finished 3rd in the Singapore Grand Prix and finished 1st in the United States Grand Prix, averaging 4.8 in the 9 races finished.\nLando Norris (McLaren) starts 3rd; Norris set no qualifying lap time. Norris is 5th in the championship with 264 points, with 3 wins. Last 3 races: finished 2nd in the Las Vegas Grand Prix; finished 1st in the Brazilian Grand Prix; finished 5th in the Mexico City Grand Prix. From 3rd on the grid in 2014 to 2025, drivers finished in the top three 55% of the time and won 11% of the time (251 starts). In 2026, Norris has out-qualified teammate Piastri in 14 of 21 qualifying sessions and finished ahead in 13 of 20 races, leaving out 1 race where neither was classified. Norris's McLaren uses a Mercedes power unit. In qualifying, Norris was joint 5th fastest through the speed trap (324 km/h) and ranked 3rd, 6th and 4th in sectors one, two and three. At those circuits, Norris finished 5th in the Japanese Grand Prix, finished 2nd in the Miami Grand Prix, finished 3rd in the Barcelona Grand Prix, finished 4th in the British Grand Prix, finished 7th in the Belgian Grand Prix, finished 1st in the Hungarian Grand Prix, finished 9th in the Bahrain Grand Prix in Malaysia, finished 4th in the Singapore Grand Prix and finished 5th in the United States Grand Prix, averaging 4.4 in the 9 races finished.\nOscar Piastri (McLaren) starts 4th; Piastri set no qualifying lap time. Piastri is 7th in the championship with 167 points. Last 3 races: finished 3rd in the Las Vegas Grand Prix; finished 6th in the Brazilian Grand Prix; finished 13th in the Mexico City Grand Prix. From 4th on the grid in 2014 to 2025, drivers finished in the top three 34% of the time and won 4% of the time (252 starts). In 2026, Piastri has out-qualified teammate Norris in 7 of 21 qualifying sessions and finished ahead in 7 of 20 races, leaving out 1 race where neither was classified. Piastri's McLaren uses a Mercedes power unit. In qualifying, Piastri was joint 7th fastest through the speed trap (323 km/h) and ranked 5th, 5th and 3rd in sectors one, two and three. At those circuits, Piastri finished 2nd in the Japanese Grand Prix, finished 3rd in the Miami Grand Prix, finished 5th in the Barcelona Grand Prix, finished 11th in the British Grand Prix, finished 5th in the Belgian Grand Prix, retired in the Hungarian Grand Prix, finished 6th in the Bahrain Grand Prix in Malaysia, finished 5th in the Singapore Grand Prix and finished 7th in the United States Grand Prix, averaging 5.5 in the 8 races finished.\nIsack Hadjar (Red Bull) starts 5th; Hadjar set no qualifying lap time. Hadjar is 8th in the championship with 122 points. Last 3 races: finished 15th in the Las Vegas Grand Prix; finished 3rd in the Brazilian Grand Prix; finished 9th in the Mexico City Grand Prix. From 5th on the grid in 2014 to 2025, drivers finished in the top three 17% of the time and won 2% of the time (252 starts). In 2026, Hadjar has out-qualified teammate Verstappen in 4 of 17 qualifying sessions and finished ahead in 3 of 18 races. Hadjar's Red Bull uses a Red Bull Ford power unit. In qualifying, Hadjar was joint 12th fastest through the speed trap (319 km/h) and ranked 6th, 3rd and joint 6th in sectors one, two and three. At those circuits, Hadjar finished 12th in the Japanese Grand Prix, retired in the Miami Grand Prix, finished 6th in the Barcelona Grand Prix, finished 5th in the British Grand Prix, finished 6th in the Belgian Grand Prix, finished 6th in the Hungarian Grand Prix, finished 5th in the Bahrain Grand Prix in Malaysia, finished 10th in the Singapore Grand Prix and finished 6th in the United States Grand Prix, averaging 7 in the 8 races finished.\nMax Verstappen (Red Bull) starts 6th; Verstappen set no qualifying lap time. Verstappen is 2nd in the championship with 304 points, with 4 wins. Last 3 races: finished 1st in the Las Vegas Grand Prix; finished 2nd in the Brazilian Grand Prix; finished 1st in the Mexico City Grand Prix. From 6th on the grid in 2014 to 2025, drivers finished in the top three 13% of the time and won 3% of the time (252 starts). In 2026, Verstappen has out-qualified teammate Hadjar in 13 of 17 qualifying sessions and finished ahead in 15 of 18 races. Verstappen's Red Bull uses a Red Bull Ford power unit. In qualifying, Verstappen was joint 12th fastest through the speed trap (319 km/h) and ranked 4th, 2nd and 5th in sectors one, two and three. At those circuits, Verstappen finished 8th in the Japanese Grand Prix, finished 5th in the Miami Grand Prix, finished 4th in the Barcelona Grand Prix, finished 20th in the British Grand Prix, finished 3rd in the Belgian Grand Prix, finished 2nd in the Hungarian Grand Prix, finished 1st in the Bahrain Grand Prix in Malaysia, finished 1st in the Singapore Grand Prix and finished 3rd in the United States Grand Prix, averaging 5.2 in the 9 races finished.\nCharles Leclerc (Ferrari) starts 7th; Leclerc set no qualifying lap time. Leclerc is 6th in the championship with 250 points, with 1 win. Last 3 races: finished 10th in the Las Vegas Grand Prix; finished 8th in the Brazilian Grand Prix; finished 4th in the Mexico City Grand Prix. From 7th on the grid in 2014 to 2025, drivers finished in the top three 7% of the time and won 0% of the time (249 starts). In 2026, Leclerc has out-qualified teammate Hamilton in 12 of 21 qualifying sessions and finished ahead in 10 of 21 races. Leclerc's Ferrari uses a Ferrari power unit. In qualifying, Leclerc was joint 12th fastest through the speed trap (319 km/h) and ranked 8th, 9th and joint 6th in sectors one, two and three. At those circuits, Leclerc finished 3rd in the Japanese Grand Prix, finished 8th in the Miami Grand Prix, finished 15th in the Barcelona Grand Prix, finished 1st in the British Grand Prix, finished 2nd in the Belgian Grand Prix, finished 4th in the Hungarian Grand Prix, finished 4th in the Bahrain Grand Prix in Malaysia, finished 2nd in the Singapore Grand Prix and finished 2nd in the United States Grand Prix, averaging 4.6 in the 9 races finished.\nArvid Lindblad (RB F1 Team) starts 8th; Lindblad set no qualifying lap time. Lindblad is 11th in the championship with 38 points. Last 3 races: retired in the Las Vegas Grand Prix; finished 11th in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 8th on the grid in 2014 to 2025, drivers finished in the top three 3% of the time and won 0% of the time (251 starts). In 2026, Lindblad has out-qualified teammate Lawson in 8 of 18 qualifying sessions and finished ahead in 4 of 18 races. Lindblad's RB F1 Team uses a Red Bull Ford power unit. In qualifying, Lindblad was 20th fastest through the speed trap (314 km/h) and ranked 10th, 7th and 9th in sectors one, two and three. At those circuits, Lindblad finished 14th in the Japanese Grand Prix, finished 14th in the Miami Grand Prix, finished 9th in the Barcelona Grand Prix, finished 7th in the British Grand Prix, finished 9th in the Belgian Grand Prix, finished 10th in the Hungarian Grand Prix, finished 10th in the Bahrain Grand Prix in Malaysia, finished 15th in the Singapore Grand Prix and finished 12th in the United States Grand Prix, averaging 11.1 in the 9 races finished.\nLewis Hamilton (Ferrari) starts 9th; Hamilton set no qualifying lap time. Hamilton is 3rd in the championship with 267 points, with 1 win. Last 3 races: finished 7th in the Las Vegas Grand Prix; finished 9th in the Brazilian Grand Prix; finished 2nd in the Mexico City Grand Prix. From 9th on the grid in 2014 to 2025, drivers finished in the top three 3% of the time and won 0% of the time (252 starts). In 2026, Hamilton has out-qualified teammate Leclerc in 9 of 21 qualifying sessions and finished ahead in 11 of 21 races. Hamilton's Ferrari uses a Ferrari power unit. In qualifying, Hamilton was joint 12th fastest through the speed trap (319 km/h) and ranked 9th, 10th and 8th in sectors one, two and three. At those circuits, Hamilton finished 6th in the Japanese Grand Prix, finished 6th in the Miami Grand Prix, finished 1st in the Barcelona Grand Prix, finished 3rd in the British Grand Prix, finished 4th in the Belgian Grand Prix, finished 5th in the Hungarian Grand Prix, finished 3rd in the Bahrain Grand Prix in Malaysia, finished 6th in the Singapore Grand Prix and finished 4th in the United States Grand Prix, averaging 4.2 in the 9 races finished.\nLiam Lawson (RB F1 Team) starts 10th; Lawson set no qualifying lap time. Lawson is 9th in the championship with 89 points. Last 3 races: finished 14th in the Las Vegas Grand Prix; finished 7th in the Brazilian Grand Prix; finished 7th in the Mexico City Grand Prix. From 10th on the grid in 2014 to 2025, drivers finished in the top three 4% of the time and won 2% of the time (250 starts). In 2026, Lawson has out-qualified teammate Lindblad in 10 of 18 qualifying sessions and finished ahead in 14 of 18 races. Lawson's RB F1 Team uses a Red Bull Ford power unit. In qualifying, Lawson was joint 21st fastest through the speed trap (313 km/h) and ranked 12th, 8th and 10th in sectors one, two and three. At those circuits, Lawson finished 9th in the Japanese Grand Prix, retired in the Miami Grand Prix, finished 8th in the Barcelona Grand Prix, finished 6th in the British Grand Prix, finished 12th in the Belgian Grand Prix, finished 8th in the Hungarian Grand Prix, finished 7th in the Bahrain Grand Prix in Malaysia, finished 7th in the Singapore Grand Prix and finished 9th in the United States Grand Prix, averaging 8.2 in the 8 races finished.\nOliver Bearman (Haas F1 Team) starts 11th; Bearman set no qualifying lap time. Bearman is 13th in the championship with 23 points. Last 3 races: finished 13th in the Las Vegas Grand Prix; finished 17th in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 11th on the grid in 2014 to 2025, drivers finished in the top three 2% of the time and won 0% of the time (249 starts). In 2026, Bearman has out-qualified teammate Camara in 1 of 2 qualifying sessions and finished ahead in 2 of 2 races. Bearman's Haas F1 Team uses a Ferrari power unit. In qualifying, Bearman was joint 7th fastest through the speed trap (323 km/h) and ranked 7th, 13th and 12th in sectors one, two and three. At those circuits, Bearman retired in the Japanese Grand Prix, finished 11th in the Miami Grand Prix, finished 17th in the Barcelona Grand Prix, finished 12th in the British Grand Prix, finished 14th in the Belgian Grand Prix, finished 19th in the Hungarian Grand Prix, finished 14th in the Bahrain Grand Prix in Malaysia, finished 12th in the Singapore Grand Prix and retired in the United States Grand Prix, averaging 14.1 in the 7 races finished.\nPierre Gasly (Alpine F1 Team) starts 12th; Gasly set no qualifying lap time. Gasly is 10th in the championship with 52 points. Last 3 races: finished 5th in the Las Vegas Grand Prix; finished 14th in the Brazilian Grand Prix; finished 17th in the Mexico City Grand Prix. From 12th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (249 starts). In 2026, Gasly has out-qualified teammate Colapinto in 16 of 21 qualifying sessions and finished ahead in 12 of 20 races, leaving out 1 race where neither was classified. Gasly's Alpine F1 Team uses a Mercedes power unit. In qualifying, Gasly was 3rd fastest through the speed trap (328 km/h) and ranked 14th, 11th and 15th in sectors one, two and three. At those circuits, Gasly finished 7th in the Japanese Grand Prix, retired in the Miami Grand Prix, finished 7th in the Barcelona Grand Prix, finished 10th in the British Grand Prix, finished 11th in the Belgian Grand Prix, finished 12th in the Hungarian Grand Prix, finished 16th in the Bahrain Grand Prix in Malaysia, finished 11th in the Singapore Grand Prix and finished 10th in the United States Grand Prix, averaging 10.5 in the 8 races finished.\nGabriel Bortoleto (Audi) starts 13th; Bortoleto set no qualifying lap time. Bortoleto is 14th in the championship with 14 points. Last 3 races: finished 12th in the Las Vegas Grand Prix; finished 16th in the Brazilian Grand Prix; finished 8th in the Mexico City Grand Prix. From 13th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (251 starts). In 2026, Bortoleto has out-qualified teammate Hülkenberg in 9 of 21 qualifying sessions and finished ahead in 9 of 21 races. Bortoleto's Audi uses a Audi power unit. In qualifying, Bortoleto was joint 5th fastest through the speed trap (324 km/h) and ranked 11th, 15th and 11th in sectors one, two and three. At those circuits, Bortoleto finished 13th in the Japanese Grand Prix, finished 12th in the Miami Grand Prix, finished 11th in the Barcelona Grand Prix, finished 8th in the British Grand Prix, finished 8th in the Belgian Grand Prix, finished 11th in the Hungarian Grand Prix, finished 18th in the Bahrain Grand Prix in Malaysia, retired in the Singapore Grand Prix and finished 13th in the United States Grand Prix, averaging 11.8 in the 8 races finished.\nFranco Colapinto (Alpine F1 Team) starts 14th; Colapinto set no qualifying lap time. Colapinto is 12th in the championship with 35 points. Last 3 races: finished 6th in the Las Vegas Grand Prix; finished 13th in the Brazilian Grand Prix; finished 15th in the Mexico City Grand Prix. From 14th on the grid in 2014 to 2025, drivers finished in the top three 2% of the time and won 1% of the time (251 starts). In 2026, Colapinto has out-qualified teammate Gasly in 5 of 21 qualifying sessions and finished ahead in 8 of 20 races, leaving out 1 race where neither was classified. Colapinto's Alpine F1 Team uses a Mercedes power unit. In qualifying, Colapinto was 4th fastest through the speed trap (326 km/h) and ranked 13th, 12th and 16th in sectors one, two and three. At those circuits, Colapinto finished 16th in the Japanese Grand Prix, finished 7th in the Miami Grand Prix, finished 10th in the Barcelona Grand Prix, finished 9th in the British Grand Prix, finished 10th in the Belgian Grand Prix, finished 15th in the Hungarian Grand Prix, finished 13th in the Bahrain Grand Prix in Malaysia, retired in the Singapore Grand Prix and retired in the United States Grand Prix, averaging 11.4 in the 7 races finished.\nRafael Camara (Haas F1 Team) starts 15th; Camara set no qualifying lap time. Camara has no championship points yet. Last 3 races: finished 16th in the Las Vegas Grand Prix; finished 20th in the Brazilian Grand Prix; did not race in the Mexico City Grand Prix. From 15th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (249 starts). In 2026, Camara has out-qualified teammate Bearman in 1 of 2 qualifying sessions and finished ahead in 0 of 2 races. Camara's Haas F1 Team uses a Ferrari power unit. In qualifying, Camara was joint 10th fastest through the speed trap (320 km/h) and ranked 15th, 19th and 14th in sectors one, two and three. Camara has not raced at those circuits this season.\nNico Hülkenberg (Audi) starts 16th; Hülkenberg set no qualifying lap time. Hülkenberg is 15th in the championship with 14 points. Last 3 races: finished 11th in the Las Vegas Grand Prix; finished 10th in the Brazilian Grand Prix; finished 14th in the Mexico City Grand Prix. From 16th on the grid in 2014 to 2025, drivers finished in the top three 0% of the time and won 0% of the time (251 starts). In 2026, Hülkenberg has out-qualified teammate Bortoleto in 12 of 21 qualifying sessions and finished ahead in 12 of 21 races. Hülkenberg's Audi uses a Audi power unit. In qualifying, Hülkenberg was 19th fastest through the speed trap (317 km/h) and ranked 16th, 14th and 13th in sectors one, two and three. At those circuits, Hülkenberg finished 11th in the Japanese Grand Prix, retired in the Miami Grand Prix, retired in the Barcelona Grand Prix, retired in the British Grand Prix, finished 13th in the Belgian Grand Prix, finished 9th in the Hungarian Grand Prix, finished 11th in the Bahrain Grand Prix in Malaysia, finished 8th in the Singapore Grand Prix and finished 11th in the United States Grand Prix, averaging 10.5 in the 6 races finished.\nCarlos Sainz (Williams) starts 17th; Sainz set no qualifying lap time. Sainz is 16th in the championship with 11 points. Last 3 races: finished 8th in the Las Vegas Grand Prix; finished 19th in the Brazilian Grand Prix; finished 12th in the Mexico City Grand Prix. From 17th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (248 starts). In 2026, Sainz has out-qualified teammate Albon in 16 of 20 qualifying sessions and finished ahead in 12 of 21 races. Sainz's Williams uses a Mercedes power unit. In qualifying, Sainz was 2nd fastest through the speed trap (337 km/h) and ranked 17th, 18th and 17th in sectors one, two and three. At those circuits, Sainz finished 15th in the Japanese Grand Prix, finished 9th in the Miami Grand Prix, finished 12th in the Barcelona Grand Prix, finished 17th in the British Grand Prix, finished 16th in the Belgian Grand Prix, finished 18th in the Hungarian Grand Prix, finished 17th in the Bahrain Grand Prix in Malaysia, finished 14th in the Singapore Grand Prix and finished 18th in the United States Grand Prix, averaging 15.1 in the 9 races finished.\nAlexander Albon (Williams) starts 18th; Albon set no qualifying lap time. Albon is 19th in the championship with 5 points. Last 3 races: withdrew in the Las Vegas Grand Prix; finished 15th in the Brazilian Grand Prix; finished 11th in the Mexico City Grand Prix. From 18th on the grid in 2014 to 2025, drivers finished in the top three 0% of the time and won 0% of the time (244 starts). In 2026, Albon has out-qualified teammate Sainz in 4 of 20 qualifying sessions and finished ahead in 9 of 21 races. Albon's Williams uses a Mercedes power unit. In qualifying, Albon was the fastest through the speed trap (338 km/h) and ranked 18th, 17th and 18th in sectors one, two and three. At those circuits, Albon finished 20th in the Japanese Grand Prix, finished 10th in the Miami Grand Prix, retired in the Barcelona Grand Prix, retired in the British Grand Prix, finished 15th in the Belgian Grand Prix, finished 17th in the Hungarian Grand Prix, retired in the Bahrain Grand Prix in Malaysia, finished 18th in the Singapore Grand Prix and finished 17th in the United States Grand Prix, averaging 16.2 in the 6 races finished.\nFernando Alonso (Aston Martin) starts 19th; Alonso set no qualifying lap time. Alonso is 18th in the championship with 7 points. Last 3 races: finished 19th in the Las Vegas Grand Prix; finished 12th in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 19th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (226 starts). In 2026, Alonso has out-qualified teammate Stroll in 17 of 19 qualifying sessions and finished ahead in 11 of 15 races, leaving out 6 races where neither was classified. Alonso's Aston Martin uses a Honda power unit. In qualifying, Alonso was joint 12th fastest through the speed trap (319 km/h) and ranked 19th, 16th and 19th in sectors one, two and three. At those circuits, Alonso finished 18th in the Japanese Grand Prix, finished 15th in the Miami Grand Prix, retired in the Barcelona Grand Prix, finished 18th in the British Grand Prix, finished 19th in the Belgian Grand Prix, finished 14th in the Hungarian Grand Prix, finished 8th in the Bahrain Grand Prix in Malaysia, finished 16th in the Singapore Grand Prix and finished 16th in the United States Grand Prix, averaging 15.5 in the 8 races finished.\nLance Stroll (Aston Martin) starts 20th; Stroll set no qualifying lap time. Stroll has no championship points yet. Last 3 races: finished 17th in the Las Vegas Grand Prix; retired in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 20th on the grid in 2014 to 2025, drivers finished in the top three 2% of the time and won 0% of the time (170 starts). In 2026, Stroll has out-qualified teammate Alonso in 2 of 19 qualifying sessions and finished ahead in 4 of 15 races, leaving out 6 races where neither was classified. Stroll's Aston Martin uses a Honda power unit. In qualifying, Stroll was joint 21st fastest through the speed trap (313 km/h) and ranked 21st, 20th and 20th in sectors one, two and three. At those circuits, Stroll retired in the Japanese Grand Prix, finished 17th in the Miami Grand Prix, retired in the Barcelona Grand Prix, finished 19th in the British Grand Prix, retired in the Belgian Grand Prix, finished 13th in the Hungarian Grand Prix, finished 12th in the Bahrain Grand Prix in Malaysia, retired in the Singapore Grand Prix and finished 15th in the United States Grand Prix, averaging 15.2 in the 5 races finished.\nValtteri Bottas (Cadillac F1 Team) starts 21st; Bottas set no qualifying lap time. Bottas has no championship points yet. Last 3 races: finished 18th in the Las Vegas Grand Prix; withdrew in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 21st on the grid in 2014 to 2025, drivers finished in the top three 3% of the time and won 0% of the time (35 starts). In 2026, Bottas has out-qualified teammate Pérez in 9 of 21 qualifying sessions and finished ahead in 5 of 19 races, leaving out 2 races where neither was classified. Bottas's Cadillac F1 Team uses a Ferrari power unit. In qualifying, Bottas was joint 12th fastest through the speed trap (319 km/h) and ranked 20th, 21st and 22nd in sectors one, two and three. At those circuits, Bottas finished 19th in the Japanese Grand Prix, finished 18th in the Miami Grand Prix, retired in the Barcelona Grand Prix, finished 16th in the British Grand Prix, finished 18th in the Belgian Grand Prix, retired in the Hungarian Grand Prix, retired in the Bahrain Grand Prix in Malaysia, finished 19th in the Singapore Grand Prix and retired in the United States Grand Prix, averaging 18 in the 5 races finished.\nSergio Pérez (Cadillac F1 Team) starts 22nd; Pérez set no qualifying lap time. Pérez has no championship points yet. Last 3 races: retired in the Las Vegas Grand Prix; finished 18th in the Brazilian Grand Prix; finished 16th in the Mexico City Grand Prix. From 22nd on the grid in 2014 to 2025, drivers finished in the top three 0% of the time and won 0% of the time (22 starts). In 2026, Pérez has out-qualified teammate Bottas in 12 of 21 qualifying sessions and finished ahead in 14 of 19 races, leaving out 2 races where neither was classified. Pérez's Cadillac F1 Team uses a Ferrari power unit. In qualifying, Pérez was joint 12th fastest through the speed trap (319 km/h) and ranked 22nd, 22nd and 21st in sectors one, two and three. At those circuits, Pérez finished 17th in the Japanese Grand Prix, finished 16th in the Miami Grand Prix, finished 14th in the Barcelona Grand Prix, finished 14th in the British Grand Prix, retired in the Belgian Grand Prix, retired in the Hungarian Grand Prix, finished 19th in the Bahrain Grand Prix in Malaysia, finished 17th in the Singapore Grand Prix and finished 19th in the United States Grand Prix, averaging 16.6 in the 7 races finished.",
+  "request": {
+    "model": "jev-1.13.0",
+    "state": "Race: the Qatar Grand Prix, round 22 of 23 in the 2026 season, at Lusail International Circuit (Lusail, Qatar).\nThe race starts at 16:00 UTC on 29 November 2026, with 22 drivers on the grid.\nThe grid is provisional: it is the qualifying order, and grid penalties announced after qualifying are not included.\nThe 2026 season is the first under new technical rules, so the historical rates below come from 2014 to 2025 and are only a rough guide.\nThis circuit has held 4 championship races, most recently in 2025.\nQualifying was dry (air 22 C, track 26 C).\nConstructors' championship after round 21: 1st Mercedes 666 points; 2nd Ferrari 517 points; 3rd Red Bull 440 points; 4th McLaren 431 points; 5th RB F1 Team 114 points.\nPower units this season, over 21 races: Mercedes (8 cars) has 15 wins and 34 podiums; Red Bull Ford (4 cars) has 4 wins and 16 podiums; Ferrari (6 cars) has 2 wins and 13 podiums; Audi (2 cars) has 0 wins and 0 podiums; Honda (2 cars) has 0 wins and 0 podiums.\nSpeed-trap and sector rankings from qualifying are a rough proxy for straight-line speed and cornering; they are not aero measurements.\nFastest through the qualifying speed trap: Albon 338 km/h, Sainz 337 km/h, Gasly 328 km/h.\nThis circuit is classed as having high-speed corners and hot race conditions (this project's own classification). Earlier races this season at circuits sharing a trait: Japanese Grand Prix (high-speed corners), Miami Grand Prix (hot), Barcelona Grand Prix (high-speed corners), British Grand Prix (high-speed corners), Belgian Grand Prix (high-speed corners), Hungarian Grand Prix (hot), Bahrain Grand Prix in Malaysia (high-speed corners, hot), Singapore Grand Prix (hot), United States Grand Prix (high-speed corners).\n\nDrivers, in grid order:\nGeorge Russell (Mercedes) starts 1st; Russell set no qualifying lap time. Russell is 4th in the championship with 264 points, with 3 wins. Last 3 races: finished 9th in the Las Vegas Grand Prix; finished 4th in the Brazilian Grand Prix; finished 6th in the Mexico City Grand Prix. From 1st on the grid in 2014 to 2025, drivers finished in the top three 81% of the time and won 54% of the time (251 starts). In 2026, Russell has out-qualified teammate Antonelli in 9 of 21 qualifying sessions and finished ahead in 6 of 21 races. Russell's Mercedes uses a Mercedes power unit. In qualifying, Russell was joint 10th fastest through the speed trap (320 km/h) and ranked 1st, 1st and 2nd in sectors one, two and three. At those circuits, Russell finished 4th in the Japanese Grand Prix, finished 4th in the Miami Grand Prix, finished 2nd in the Barcelona Grand Prix, finished 2nd in the British Grand Prix, retired in the Belgian Grand Prix, finished 7th in the Hungarian Grand Prix, finished 20th in the Bahrain Grand Prix in Malaysia, finished 9th in the Singapore Grand Prix and finished 8th in the United States Grand Prix, averaging 7 in the 8 races finished.\nAndrea Kimi Antonelli (Mercedes) starts 2nd; Antonelli set no qualifying lap time. Antonelli is 1st in the championship with 402 points, with 9 wins. Last 3 races: finished 4th in the Las Vegas Grand Prix; finished 5th in the Brazilian Grand Prix; finished 3rd in the Mexico City Grand Prix. From 2nd on the grid in 2014 to 2025, drivers finished in the top three 72% of the time and won 24% of the time (250 starts). In 2026, Antonelli has out-qualified teammate Russell in 12 of 21 qualifying sessions and finished ahead in 15 of 21 races. Antonelli's Mercedes uses a Mercedes power unit. In qualifying, Antonelli was 9th fastest through the speed trap (321 km/h) and ranked 2nd, 4th and 1st in sectors one, two and three. At those circuits, Antonelli finished 1st in the Japanese Grand Prix, finished 1st in the Miami Grand Prix, finished 16th in the Barcelona Grand Prix, finished 15th in the British Grand Prix, finished 1st in the Belgian Grand Prix, finished 3rd in the Hungarian Grand Prix, finished 2nd in the Bahrain Grand Prix in Malaysia, finished 3rd in the Singapore Grand Prix and finished 1st in the United States Grand Prix, averaging 4.8 in the 9 races finished.\nLando Norris (McLaren) starts 3rd; Norris set no qualifying lap time. Norris is 5th in the championship with 264 points, with 3 wins. Last 3 races: finished 2nd in the Las Vegas Grand Prix; finished 1st in the Brazilian Grand Prix; finished 5th in the Mexico City Grand Prix. From 3rd on the grid in 2014 to 2025, drivers finished in the top three 55% of the time and won 11% of the time (251 starts). In 2026, Norris has out-qualified teammate Piastri in 14 of 21 qualifying sessions and finished ahead in 13 of 20 races, leaving out 1 race where neither was classified. Norris's McLaren uses a Mercedes power unit. In qualifying, Norris was joint 5th fastest through the speed trap (324 km/h) and ranked 3rd, 6th and 4th in sectors one, two and three. At those circuits, Norris finished 5th in the Japanese Grand Prix, finished 2nd in the Miami Grand Prix, finished 3rd in the Barcelona Grand Prix, finished 4th in the British Grand Prix, finished 7th in the Belgian Grand Prix, finished 1st in the Hungarian Grand Prix, finished 9th in the Bahrain Grand Prix in Malaysia, finished 4th in the Singapore Grand Prix and finished 5th in the United States Grand Prix, averaging 4.4 in the 9 races finished.\nOscar Piastri (McLaren) starts 4th; Piastri set no qualifying lap time. Piastri is 7th in the championship with 167 points. Last 3 races: finished 3rd in the Las Vegas Grand Prix; finished 6th in the Brazilian Grand Prix; finished 13th in the Mexico City Grand Prix. From 4th on the grid in 2014 to 2025, drivers finished in the top three 34% of the time and won 4% of the time (252 starts). In 2026, Piastri has out-qualified teammate Norris in 7 of 21 qualifying sessions and finished ahead in 7 of 20 races, leaving out 1 race where neither was classified. Piastri's McLaren uses a Mercedes power unit. In qualifying, Piastri was joint 7th fastest through the speed trap (323 km/h) and ranked 5th, 5th and 3rd in sectors one, two and three. At those circuits, Piastri finished 2nd in the Japanese Grand Prix, finished 3rd in the Miami Grand Prix, finished 5th in the Barcelona Grand Prix, finished 11th in the British Grand Prix, finished 5th in the Belgian Grand Prix, retired in the Hungarian Grand Prix, finished 6th in the Bahrain Grand Prix in Malaysia, finished 5th in the Singapore Grand Prix and finished 7th in the United States Grand Prix, averaging 5.5 in the 8 races finished.\nIsack Hadjar (Red Bull) starts 5th; Hadjar set no qualifying lap time. Hadjar is 8th in the championship with 122 points. Last 3 races: finished 15th in the Las Vegas Grand Prix; finished 3rd in the Brazilian Grand Prix; finished 9th in the Mexico City Grand Prix. From 5th on the grid in 2014 to 2025, drivers finished in the top three 17% of the time and won 2% of the time (252 starts). In 2026, Hadjar has out-qualified teammate Verstappen in 4 of 17 qualifying sessions and finished ahead in 3 of 18 races. Hadjar's Red Bull uses a Red Bull Ford power unit. In qualifying, Hadjar was joint 12th fastest through the speed trap (319 km/h) and ranked 6th, 3rd and joint 6th in sectors one, two and three. At those circuits, Hadjar finished 12th in the Japanese Grand Prix, retired in the Miami Grand Prix, finished 6th in the Barcelona Grand Prix, finished 5th in the British Grand Prix, finished 6th in the Belgian Grand Prix, finished 6th in the Hungarian Grand Prix, finished 5th in the Bahrain Grand Prix in Malaysia, finished 10th in the Singapore Grand Prix and finished 6th in the United States Grand Prix, averaging 7 in the 8 races finished.\nMax Verstappen (Red Bull) starts 6th; Verstappen set no qualifying lap time. Verstappen is 2nd in the championship with 304 points, with 4 wins. Last 3 races: finished 1st in the Las Vegas Grand Prix; finished 2nd in the Brazilian Grand Prix; finished 1st in the Mexico City Grand Prix. From 6th on the grid in 2014 to 2025, drivers finished in the top three 13% of the time and won 3% of the time (252 starts). In 2026, Verstappen has out-qualified teammate Hadjar in 13 of 17 qualifying sessions and finished ahead in 15 of 18 races. Verstappen's Red Bull uses a Red Bull Ford power unit. In qualifying, Verstappen was joint 12th fastest through the speed trap (319 km/h) and ranked 4th, 2nd and 5th in sectors one, two and three. At those circuits, Verstappen finished 8th in the Japanese Grand Prix, finished 5th in the Miami Grand Prix, finished 4th in the Barcelona Grand Prix, finished 20th in the British Grand Prix, finished 3rd in the Belgian Grand Prix, finished 2nd in the Hungarian Grand Prix, finished 1st in the Bahrain Grand Prix in Malaysia, finished 1st in the Singapore Grand Prix and finished 3rd in the United States Grand Prix, averaging 5.2 in the 9 races finished.\nCharles Leclerc (Ferrari) starts 7th; Leclerc set no qualifying lap time. Leclerc is 6th in the championship with 250 points, with 1 win. Last 3 races: finished 10th in the Las Vegas Grand Prix; finished 8th in the Brazilian Grand Prix; finished 4th in the Mexico City Grand Prix. From 7th on the grid in 2014 to 2025, drivers finished in the top three 7% of the time and won 0% of the time (249 starts). In 2026, Leclerc has out-qualified teammate Hamilton in 12 of 21 qualifying sessions and finished ahead in 10 of 21 races. Leclerc's Ferrari uses a Ferrari power unit. In qualifying, Leclerc was joint 12th fastest through the speed trap (319 km/h) and ranked 8th, 9th and joint 6th in sectors one, two and three. At those circuits, Leclerc finished 3rd in the Japanese Grand Prix, finished 8th in the Miami Grand Prix, finished 15th in the Barcelona Grand Prix, finished 1st in the British Grand Prix, finished 2nd in the Belgian Grand Prix, finished 4th in the Hungarian Grand Prix, finished 4th in the Bahrain Grand Prix in Malaysia, finished 2nd in the Singapore Grand Prix and finished 2nd in the United States Grand Prix, averaging 4.6 in the 9 races finished.\nArvid Lindblad (RB F1 Team) starts 8th; Lindblad set no qualifying lap time. Lindblad is 11th in the championship with 38 points. Last 3 races: retired in the Las Vegas Grand Prix; finished 11th in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 8th on the grid in 2014 to 2025, drivers finished in the top three 3% of the time and won 0% of the time (251 starts). In 2026, Lindblad has out-qualified teammate Lawson in 8 of 18 qualifying sessions and finished ahead in 4 of 18 races. Lindblad's RB F1 Team uses a Red Bull Ford power unit. In qualifying, Lindblad was 20th fastest through the speed trap (314 km/h) and ranked 10th, 7th and 9th in sectors one, two and three. At those circuits, Lindblad finished 14th in the Japanese Grand Prix, finished 14th in the Miami Grand Prix, finished 9th in the Barcelona Grand Prix, finished 7th in the British Grand Prix, finished 9th in the Belgian Grand Prix, finished 10th in the Hungarian Grand Prix, finished 10th in the Bahrain Grand Prix in Malaysia, finished 15th in the Singapore Grand Prix and finished 12th in the United States Grand Prix, averaging 11.1 in the 9 races finished.\nLewis Hamilton (Ferrari) starts 9th; Hamilton set no qualifying lap time. Hamilton is 3rd in the championship with 267 points, with 1 win. Last 3 races: finished 7th in the Las Vegas Grand Prix; finished 9th in the Brazilian Grand Prix; finished 2nd in the Mexico City Grand Prix. From 9th on the grid in 2014 to 2025, drivers finished in the top three 3% of the time and won 0% of the time (252 starts). In 2026, Hamilton has out-qualified teammate Leclerc in 9 of 21 qualifying sessions and finished ahead in 11 of 21 races. Hamilton's Ferrari uses a Ferrari power unit. In qualifying, Hamilton was joint 12th fastest through the speed trap (319 km/h) and ranked 9th, 10th and 8th in sectors one, two and three. At those circuits, Hamilton finished 6th in the Japanese Grand Prix, finished 6th in the Miami Grand Prix, finished 1st in the Barcelona Grand Prix, finished 3rd in the British Grand Prix, finished 4th in the Belgian Grand Prix, finished 5th in the Hungarian Grand Prix, finished 3rd in the Bahrain Grand Prix in Malaysia, finished 6th in the Singapore Grand Prix and finished 4th in the United States Grand Prix, averaging 4.2 in the 9 races finished.\nLiam Lawson (RB F1 Team) starts 10th; Lawson set no qualifying lap time. Lawson is 9th in the championship with 89 points. Last 3 races: finished 14th in the Las Vegas Grand Prix; finished 7th in the Brazilian Grand Prix; finished 7th in the Mexico City Grand Prix. From 10th on the grid in 2014 to 2025, drivers finished in the top three 4% of the time and won 2% of the time (250 starts). In 2026, Lawson has out-qualified teammate Lindblad in 10 of 18 qualifying sessions and finished ahead in 14 of 18 races. Lawson's RB F1 Team uses a Red Bull Ford power unit. In qualifying, Lawson was joint 21st fastest through the speed trap (313 km/h) and ranked 12th, 8th and 10th in sectors one, two and three. At those circuits, Lawson finished 9th in the Japanese Grand Prix, retired in the Miami Grand Prix, finished 8th in the Barcelona Grand Prix, finished 6th in the British Grand Prix, finished 12th in the Belgian Grand Prix, finished 8th in the Hungarian Grand Prix, finished 7th in the Bahrain Grand Prix in Malaysia, finished 7th in the Singapore Grand Prix and finished 9th in the United States Grand Prix, averaging 8.2 in the 8 races finished.\nOliver Bearman (Haas F1 Team) starts 11th; Bearman set no qualifying lap time. Bearman is 13th in the championship with 23 points. Last 3 races: finished 13th in the Las Vegas Grand Prix; finished 17th in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 11th on the grid in 2014 to 2025, drivers finished in the top three 2% of the time and won 0% of the time (249 starts). In 2026, Bearman has out-qualified teammate Camara in 1 of 2 qualifying sessions and finished ahead in 2 of 2 races. Bearman's Haas F1 Team uses a Ferrari power unit. In qualifying, Bearman was joint 7th fastest through the speed trap (323 km/h) and ranked 7th, 13th and 12th in sectors one, two and three. At those circuits, Bearman retired in the Japanese Grand Prix, finished 11th in the Miami Grand Prix, finished 17th in the Barcelona Grand Prix, finished 12th in the British Grand Prix, finished 14th in the Belgian Grand Prix, finished 19th in the Hungarian Grand Prix, finished 14th in the Bahrain Grand Prix in Malaysia, finished 12th in the Singapore Grand Prix and retired in the United States Grand Prix, averaging 14.1 in the 7 races finished.\nPierre Gasly (Alpine F1 Team) starts 12th; Gasly set no qualifying lap time. Gasly is 10th in the championship with 52 points. Last 3 races: finished 5th in the Las Vegas Grand Prix; finished 14th in the Brazilian Grand Prix; finished 17th in the Mexico City Grand Prix. From 12th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (249 starts). In 2026, Gasly has out-qualified teammate Colapinto in 16 of 21 qualifying sessions and finished ahead in 12 of 20 races, leaving out 1 race where neither was classified. Gasly's Alpine F1 Team uses a Mercedes power unit. In qualifying, Gasly was 3rd fastest through the speed trap (328 km/h) and ranked 14th, 11th and 15th in sectors one, two and three. At those circuits, Gasly finished 7th in the Japanese Grand Prix, retired in the Miami Grand Prix, finished 7th in the Barcelona Grand Prix, finished 10th in the British Grand Prix, finished 11th in the Belgian Grand Prix, finished 12th in the Hungarian Grand Prix, finished 16th in the Bahrain Grand Prix in Malaysia, finished 11th in the Singapore Grand Prix and finished 10th in the United States Grand Prix, averaging 10.5 in the 8 races finished.\nGabriel Bortoleto (Audi) starts 13th; Bortoleto set no qualifying lap time. Bortoleto is 14th in the championship with 14 points. Last 3 races: finished 12th in the Las Vegas Grand Prix; finished 16th in the Brazilian Grand Prix; finished 8th in the Mexico City Grand Prix. From 13th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (251 starts). In 2026, Bortoleto has out-qualified teammate Hülkenberg in 9 of 21 qualifying sessions and finished ahead in 9 of 21 races. Bortoleto's Audi uses a Audi power unit. In qualifying, Bortoleto was joint 5th fastest through the speed trap (324 km/h) and ranked 11th, 15th and 11th in sectors one, two and three. At those circuits, Bortoleto finished 13th in the Japanese Grand Prix, finished 12th in the Miami Grand Prix, finished 11th in the Barcelona Grand Prix, finished 8th in the British Grand Prix, finished 8th in the Belgian Grand Prix, finished 11th in the Hungarian Grand Prix, finished 18th in the Bahrain Grand Prix in Malaysia, retired in the Singapore Grand Prix and finished 13th in the United States Grand Prix, averaging 11.8 in the 8 races finished.\nFranco Colapinto (Alpine F1 Team) starts 14th; Colapinto set no qualifying lap time. Colapinto is 12th in the championship with 35 points. Last 3 races: finished 6th in the Las Vegas Grand Prix; finished 13th in the Brazilian Grand Prix; finished 15th in the Mexico City Grand Prix. From 14th on the grid in 2014 to 2025, drivers finished in the top three 2% of the time and won 1% of the time (251 starts). In 2026, Colapinto has out-qualified teammate Gasly in 5 of 21 qualifying sessions and finished ahead in 8 of 20 races, leaving out 1 race where neither was classified. Colapinto's Alpine F1 Team uses a Mercedes power unit. In qualifying, Colapinto was 4th fastest through the speed trap (326 km/h) and ranked 13th, 12th and 16th in sectors one, two and three. At those circuits, Colapinto finished 16th in the Japanese Grand Prix, finished 7th in the Miami Grand Prix, finished 10th in the Barcelona Grand Prix, finished 9th in the British Grand Prix, finished 10th in the Belgian Grand Prix, finished 15th in the Hungarian Grand Prix, finished 13th in the Bahrain Grand Prix in Malaysia, retired in the Singapore Grand Prix and retired in the United States Grand Prix, averaging 11.4 in the 7 races finished.\nRafael Camara (Haas F1 Team) starts 15th; Camara set no qualifying lap time. Camara has no championship points yet. Last 3 races: finished 16th in the Las Vegas Grand Prix; finished 20th in the Brazilian Grand Prix; did not race in the Mexico City Grand Prix. From 15th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (249 starts). In 2026, Camara has out-qualified teammate Bearman in 1 of 2 qualifying sessions and finished ahead in 0 of 2 races. Camara's Haas F1 Team uses a Ferrari power unit. In qualifying, Camara was joint 10th fastest through the speed trap (320 km/h) and ranked 15th, 19th and 14th in sectors one, two and three. Camara has not raced at those circuits this season.\nNico Hülkenberg (Audi) starts 16th; Hülkenberg set no qualifying lap time. Hülkenberg is 15th in the championship with 14 points. Last 3 races: finished 11th in the Las Vegas Grand Prix; finished 10th in the Brazilian Grand Prix; finished 14th in the Mexico City Grand Prix. From 16th on the grid in 2014 to 2025, drivers finished in the top three 0% of the time and won 0% of the time (251 starts). In 2026, Hülkenberg has out-qualified teammate Bortoleto in 12 of 21 qualifying sessions and finished ahead in 12 of 21 races. Hülkenberg's Audi uses a Audi power unit. In qualifying, Hülkenberg was 19th fastest through the speed trap (317 km/h) and ranked 16th, 14th and 13th in sectors one, two and three. At those circuits, Hülkenberg finished 11th in the Japanese Grand Prix, retired in the Miami Grand Prix, retired in the Barcelona Grand Prix, retired in the British Grand Prix, finished 13th in the Belgian Grand Prix, finished 9th in the Hungarian Grand Prix, finished 11th in the Bahrain Grand Prix in Malaysia, finished 8th in the Singapore Grand Prix and finished 11th in the United States Grand Prix, averaging 10.5 in the 6 races finished.\nCarlos Sainz (Williams) starts 17th; Sainz set no qualifying lap time. Sainz is 16th in the championship with 11 points. Last 3 races: finished 8th in the Las Vegas Grand Prix; finished 19th in the Brazilian Grand Prix; finished 12th in the Mexico City Grand Prix. From 17th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (248 starts). In 2026, Sainz has out-qualified teammate Albon in 16 of 20 qualifying sessions and finished ahead in 12 of 21 races. Sainz's Williams uses a Mercedes power unit. In qualifying, Sainz was 2nd fastest through the speed trap (337 km/h) and ranked 17th, 18th and 17th in sectors one, two and three. At those circuits, Sainz finished 15th in the Japanese Grand Prix, finished 9th in the Miami Grand Prix, finished 12th in the Barcelona Grand Prix, finished 17th in the British Grand Prix, finished 16th in the Belgian Grand Prix, finished 18th in the Hungarian Grand Prix, finished 17th in the Bahrain Grand Prix in Malaysia, finished 14th in the Singapore Grand Prix and finished 18th in the United States Grand Prix, averaging 15.1 in the 9 races finished.\nAlexander Albon (Williams) starts 18th; Albon set no qualifying lap time. Albon is 19th in the championship with 5 points. Last 3 races: withdrew in the Las Vegas Grand Prix; finished 15th in the Brazilian Grand Prix; finished 11th in the Mexico City Grand Prix. From 18th on the grid in 2014 to 2025, drivers finished in the top three 0% of the time and won 0% of the time (244 starts). In 2026, Albon has out-qualified teammate Sainz in 4 of 20 qualifying sessions and finished ahead in 9 of 21 races. Albon's Williams uses a Mercedes power unit. In qualifying, Albon was the fastest through the speed trap (338 km/h) and ranked 18th, 17th and 18th in sectors one, two and three. At those circuits, Albon finished 20th in the Japanese Grand Prix, finished 10th in the Miami Grand Prix, retired in the Barcelona Grand Prix, retired in the British Grand Prix, finished 15th in the Belgian Grand Prix, finished 17th in the Hungarian Grand Prix, retired in the Bahrain Grand Prix in Malaysia, finished 18th in the Singapore Grand Prix and finished 17th in the United States Grand Prix, averaging 16.2 in the 6 races finished.\nFernando Alonso (Aston Martin) starts 19th; Alonso set no qualifying lap time. Alonso is 18th in the championship with 7 points. Last 3 races: finished 19th in the Las Vegas Grand Prix; finished 12th in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 19th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (226 starts). In 2026, Alonso has out-qualified teammate Stroll in 17 of 19 qualifying sessions and finished ahead in 11 of 15 races, leaving out 6 races where neither was classified. Alonso's Aston Martin uses a Honda power unit. In qualifying, Alonso was joint 12th fastest through the speed trap (319 km/h) and ranked 19th, 16th and 19th in sectors one, two and three. At those circuits, Alonso finished 18th in the Japanese Grand Prix, finished 15th in the Miami Grand Prix, retired in the Barcelona Grand Prix, finished 18th in the British Grand Prix, finished 19th in the Belgian Grand Prix, finished 14th in the Hungarian Grand Prix, finished 8th in the Bahrain Grand Prix in Malaysia, finished 16th in the Singapore Grand Prix and finished 16th in the United States Grand Prix, averaging 15.5 in the 8 races finished.\nLance Stroll (Aston Martin) starts 20th; Stroll set no qualifying lap time. Stroll has no championship points yet. Last 3 races: finished 17th in the Las Vegas Grand Prix; retired in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 20th on the grid in 2014 to 2025, drivers finished in the top three 2% of the time and won 0% of the time (170 starts). In 2026, Stroll has out-qualified teammate Alonso in 2 of 19 qualifying sessions and finished ahead in 4 of 15 races, leaving out 6 races where neither was classified. Stroll's Aston Martin uses a Honda power unit. In qualifying, Stroll was joint 21st fastest through the speed trap (313 km/h) and ranked 21st, 20th and 20th in sectors one, two and three. At those circuits, Stroll retired in the Japanese Grand Prix, finished 17th in the Miami Grand Prix, retired in the Barcelona Grand Prix, finished 19th in the British Grand Prix, retired in the Belgian Grand Prix, finished 13th in the Hungarian Grand Prix, finished 12th in the Bahrain Grand Prix in Malaysia, retired in the Singapore Grand Prix and finished 15th in the United States Grand Prix, averaging 15.2 in the 5 races finished.\nValtteri Bottas (Cadillac F1 Team) starts 21st; Bottas set no qualifying lap time. Bottas has no championship points yet. Last 3 races: finished 18th in the Las Vegas Grand Prix; withdrew in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 21st on the grid in 2014 to 2025, drivers finished in the top three 3% of the time and won 0% of the time (35 starts). In 2026, Bottas has out-qualified teammate Pérez in 9 of 21 qualifying sessions and finished ahead in 5 of 19 races, leaving out 2 races where neither was classified. Bottas's Cadillac F1 Team uses a Ferrari power unit. In qualifying, Bottas was joint 12th fastest through the speed trap (319 km/h) and ranked 20th, 21st and 22nd in sectors one, two and three. At those circuits, Bottas finished 19th in the Japanese Grand Prix, finished 18th in the Miami Grand Prix, retired in the Barcelona Grand Prix, finished 16th in the British Grand Prix, finished 18th in the Belgian Grand Prix, retired in the Hungarian Grand Prix, retired in the Bahrain Grand Prix in Malaysia, finished 19th in the Singapore Grand Prix and retired in the United States Grand Prix, averaging 18 in the 5 races finished.\nSergio Pérez (Cadillac F1 Team) starts 22nd; Pérez set no qualifying lap time. Pérez has no championship points yet. Last 3 races: retired in the Las Vegas Grand Prix; finished 18th in the Brazilian Grand Prix; finished 16th in the Mexico City Grand Prix. From 22nd on the grid in 2014 to 2025, drivers finished in the top three 0% of the time and won 0% of the time (22 starts). In 2026, Pérez has out-qualified teammate Bottas in 12 of 21 qualifying sessions and finished ahead in 14 of 19 races, leaving out 2 races where neither was classified. Pérez's Cadillac F1 Team uses a Ferrari power unit. In qualifying, Pérez was joint 12th fastest through the speed trap (319 km/h) and ranked 22nd, 22nd and 21st in sectors one, two and three. At those circuits, Pérez finished 17th in the Japanese Grand Prix, finished 16th in the Miami Grand Prix, finished 14th in the Barcelona Grand Prix, finished 14th in the British Grand Prix, retired in the Belgian Grand Prix, retired in the Hungarian Grand Prix, finished 19th in the Bahrain Grand Prix in Malaysia, finished 17th in the Singapore Grand Prix and finished 19th in the United States Grand Prix, averaging 16.6 in the 7 races finished.",
+    "questions": {
+      "podium_RUS": {
+        "type": "noul",
+        "instructions": "Will George Russell (Mercedes) finish this race in the top three?"
+      },
+      "podium_ANT": {
+        "type": "noul",
+        "instructions": "Will Andrea Kimi Antonelli (Mercedes) finish this race in the top three?"
+      },
+      "podium_NOR": {
+        "type": "noul",
+        "instructions": "Will Lando Norris (McLaren) finish this race in the top three?"
+      },
+      "podium_PIA": {
+        "type": "noul",
+        "instructions": "Will Oscar Piastri (McLaren) finish this race in the top three?"
+      },
+      "podium_HAD": {
+        "type": "noul",
+        "instructions": "Will Isack Hadjar (Red Bull) finish this race in the top three?"
+      },
+      "podium_VER": {
+        "type": "noul",
+        "instructions": "Will Max Verstappen (Red Bull) finish this race in the top three?"
+      },
+      "podium_LEC": {
+        "type": "noul",
+        "instructions": "Will Charles Leclerc (Ferrari) finish this race in the top three?"
+      },
+      "podium_LIN": {
+        "type": "noul",
+        "instructions": "Will Arvid Lindblad (RB F1 Team) finish this race in the top three?"
+      },
+      "podium_HAM": {
+        "type": "noul",
+        "instructions": "Will Lewis Hamilton (Ferrari) finish this race in the top three?"
+      },
+      "podium_LAW": {
+        "type": "noul",
+        "instructions": "Will Liam Lawson (RB F1 Team) finish this race in the top three?"
+      },
+      "podium_BEA": {
+        "type": "noul",
+        "instructions": "Will Oliver Bearman (Haas F1 Team) finish this race in the top three?"
+      },
+      "podium_GAS": {
+        "type": "noul",
+        "instructions": "Will Pierre Gasly (Alpine F1 Team) finish this race in the top three?"
+      },
+      "podium_BOR": {
+        "type": "noul",
+        "instructions": "Will Gabriel Bortoleto (Audi) finish this race in the top three?"
+      },
+      "podium_COL": {
+        "type": "noul",
+        "instructions": "Will Franco Colapinto (Alpine F1 Team) finish this race in the top three?"
+      },
+      "podium_CAM": {
+        "type": "noul",
+        "instructions": "Will Rafael Camara (Haas F1 Team) finish this race in the top three?"
+      },
+      "podium_HUL": {
+        "type": "noul",
+        "instructions": "Will Nico Hülkenberg (Audi) finish this race in the top three?"
+      },
+      "podium_SAI": {
+        "type": "noul",
+        "instructions": "Will Carlos Sainz (Williams) finish this race in the top three?"
+      },
+      "podium_ALB": {
+        "type": "noul",
+        "instructions": "Will Alexander Albon (Williams) finish this race in the top three?"
+      },
+      "podium_ALO": {
+        "type": "noul",
+        "instructions": "Will Fernando Alonso (Aston Martin) finish this race in the top three?"
+      },
+      "podium_STR": {
+        "type": "noul",
+        "instructions": "Will Lance Stroll (Aston Martin) finish this race in the top three?"
+      },
+      "podium_BOT": {
+        "type": "noul",
+        "instructions": "Will Valtteri Bottas (Cadillac F1 Team) finish this race in the top three?"
+      },
+      "podium_PER": {
+        "type": "noul",
+        "instructions": "Will Sergio Pérez (Cadillac F1 Team) finish this race in the top three?"
+      },
+      "winner": {
+        "type": "choice",
+        "instructions": "Who will win this race?",
+        "criteria": {
+          "RUS": "George Russell (Mercedes) wins the race.",
+          "ANT": "Andrea Kimi Antonelli (Mercedes) wins the race.",
+          "NOR": "Lando Norris (McLaren) wins the race.",
+          "PIA": "Oscar Piastri (McLaren) wins the race.",
+          "HAD": "Isack Hadjar (Red Bull) wins the race.",
+          "VER": "Max Verstappen (Red Bull) wins the race.",
+          "LEC": "Charles Leclerc (Ferrari) wins the race.",
+          "LIN": "Arvid Lindblad (RB F1 Team) wins the race.",
+          "HAM": "Lewis Hamilton (Ferrari) wins the race.",
+          "LAW": "Liam Lawson (RB F1 Team) wins the race.",
+          "BEA": "Oliver Bearman (Haas F1 Team) wins the race.",
+          "GAS": "Pierre Gasly (Alpine F1 Team) wins the race.",
+          "BOR": "Gabriel Bortoleto (Audi) wins the race.",
+          "COL": "Franco Colapinto (Alpine F1 Team) wins the race.",
+          "CAM": "Rafael Camara (Haas F1 Team) wins the race.",
+          "HUL": "Nico Hülkenberg (Audi) wins the race.",
+          "SAI": "Carlos Sainz (Williams) wins the race.",
+          "ALB": "Alexander Albon (Williams) wins the race.",
+          "ALO": "Fernando Alonso (Aston Martin) wins the race.",
+          "STR": "Lance Stroll (Aston Martin) wins the race.",
+          "BOT": "Valtteri Bottas (Cadillac F1 Team) wins the race.",
+          "PER": "Sergio Pérez (Cadillac F1 Team) wins the race."
+        }
+      },
+      "chaos": {
+        "type": "score",
+        "instructions": "How chaotic will this race be? Rate it on the five-level rubric. The actual level will be the highest level whose condition the race meets.",
+        "criteria": [
+          "0: calm - no safety car or virtual safety car, at most 2 retirements, and the winner led most laps.",
+          "1: lively - a virtual safety car, or 3 to 4 retirements, or 3 or more lead changes.",
+          "2: eventful - one full safety car, or a first-lap incident that brought out a yellow flag or a virtual safety car.",
+          "3: chaotic - two or more full safety cars, or 5 or more retirements.",
+          "4: bedlam - a red flag, or wet running, or a podium with none of the top six starters."
+        ]
+      }
+    }
+  },
+  "request_hash": "460ed6306d1becc695d7d6a966045ca6074b651ce24a8a25878825be04a8ee2c",
+  "response": {
+    "model": "jev-1.13.0",
+    "answers": {
+      "podium_RUS": {
+        "type": "noul",
+        "noul": 0.37
+      },
+      "podium_ANT": {
+        "type": "noul",
+        "noul": 0.71
+      },
+      "podium_NOR": {
+        "type": "noul",
+        "noul": 0.43
+      },
+      "podium_PIA": {
+        "type": "noul",
+        "noul": 0.21
+      },
+      "podium_HAD": {
+        "type": "noul",
+        "noul": 0.09
+      },
+      "podium_VER": {
+        "type": "noul",
+        "noul": 0.39
+      },
+      "podium_LEC": {
+        "type": "noul",
+        "noul": 0.23
+      },
+      "podium_LIN": {
+        "type": "noul",
+        "noul": 0.02
+      },
+      "podium_HAM": {
+        "type": "noul",
+        "noul": 0.19
+      },
+      "podium_LAW": {
+        "type": "noul",
+        "noul": 0.03
+      },
+      "podium_BEA": {
+        "type": "noul",
+        "noul": 0.02
+      },
+      "podium_GAS": {
+        "type": "noul",
+        "noul": 0.04
+      },
+      "podium_BOR": {
+        "type": "noul",
+        "noul": 0.03
+      },
+      "podium_COL": {
+        "type": "noul",
+        "noul": 0.03
+      },
+      "podium_CAM": {
+        "type": "noul",
+        "noul": 0.02
+      },
+      "podium_HUL": {
+        "type": "noul",
+        "noul": 0.02
+      },
+      "podium_SAI": {
+        "type": "noul",
+        "noul": 0.03
+      },
+      "podium_ALB": {
+        "type": "noul",
+        "noul": 0.03
+      },
+      "podium_ALO": {
+        "type": "noul",
+        "noul": 0.03
+      },
+      "podium_STR": {
+        "type": "noul",
+        "noul": 0.02
+      },
+      "podium_BOT": {
+        "type": "noul",
+        "noul": 0.02
+      },
+      "podium_PER": {
+        "type": "noul",
+        "noul": 0.02
+      },
+      "winner": {
+        "type": "choice",
+        "choice": "ANT",
+        "confidence": 0.86,
+        "probabilities": {
+          "RUS": 0.09,
+          "ANT": 0.87,
+          "NOR": 0.0,
+          "PIA": 0.0,
+          "HAD": 0.0,
+          "VER": 0.04,
+          "LEC": 0.0,
+          "LIN": 0.0,
+          "HAM": 0.0,
+          "LAW": 0.0,
+          "BEA": 0.0,
+          "GAS": 0.0,
+          "BOR": 0.0,
+          "COL": 0.0,
+          "CAM": 0.0,
+          "HUL": 0.0,
+          "SAI": 0.0,
+          "ALB": 0.0,
+          "ALO": 0.0,
+          "STR": 0.0,
+          "BOT": 0.0,
+          "PER": 0.0
+        }
+      },
+      "chaos": {
+        "type": "score",
+        "score": 1.71,
+        "confidence": 0.0,
+        "legend": {
+          "0": "0: calm - no safety car or virtual safety car, at most 2 retirements, and the winner led most laps.",
+          "1": "1: lively - a virtual safety car, or 3 to 4 retirements, or 3 or more lead changes.",
+          "2": "2: eventful - one full safety car, or a first-lap incident that brought out a yellow flag or a virtual safety car.",
+          "3": "3: chaotic - two or more full safety cars, or 5 or more retirements.",
+          "4": "4: bedlam - a red flag, or wet running, or a podium with none of the top six starters."
+        },
+        "probabilities": {
+          "0": 0.33,
+          "1": 0.18,
+          "2": 0.04,
+          "3": 0.35,
+          "4": 0.1
+        }
+      }
+    },
+    "usage": {
+      "input_tokens": 9291,
+      "output_tokens": 608
+    }
+  },
+  "jev": {
+    "url": "https://api.typesafe.ai/v1/systemone",
+    "model_requested": "jev-1.13.0",
+    "model_id": "jev-1.13.0",
+    "provider": "typesafe-ai",
+    "generation_id": null,
+    "cost_usd": null,
+    "input_tokens": 9291,
+    "output_tokens": 608,
+    "latency_ms": 157,
+    "requested_at": "2026-11-29T02:13:07.602483Z"
+  },
+  "calls": {
+    "podium": {
+      "RUS": 0.37,
+      "ANT": 0.71,
+      "NOR": 0.43,
+      "PIA": 0.21,
+      "HAD": 0.09,
+      "VER": 0.39,
+      "LEC": 0.23,
+      "LIN": 0.02,
+      "HAM": 0.19,
+      "LAW": 0.03,
+      "BEA": 0.02,
+      "GAS": 0.04,
+      "BOR": 0.03,
+      "COL": 0.03,
+      "CAM": 0.02,
+      "HUL": 0.02,
+      "SAI": 0.03,
+      "ALB": 0.03,
+      "ALO": 0.03,
+      "STR": 0.02,
+      "BOT": 0.02,
+      "PER": 0.02
+    },
+    "winner": {
+      "choice": "ANT",
+      "confidence": 0.86,
+      "probabilities": {
+        "RUS": 0.09,
+        "ANT": 0.87,
+        "NOR": 0.0,
+        "PIA": 0.0,
+        "HAD": 0.0,
+        "VER": 0.04,
+        "LEC": 0.0,
+        "LIN": 0.0,
+        "HAM": 0.0,
+        "LAW": 0.0,
+        "BEA": 0.0,
+        "GAS": 0.0,
+        "BOR": 0.0,
+        "COL": 0.0,
+        "CAM": 0.0,
+        "HUL": 0.0,
+        "SAI": 0.0,
+        "ALB": 0.0,
+        "ALO": 0.0,
+        "STR": 0.0,
+        "BOT": 0.0,
+        "PER": 0.0
+      }
+    },
+    "chaos": {
+      "score": 1.71,
+      "confidence": 0.0
+    }
+  },
+  "error": null,
+  "extra": {
+    "snapshot": {
+      "season": 2026,
+      "round": 22,
+      "race_name": "Qatar Grand Prix",
+      "built_at": "2026-11-29T02:11:01.300105Z",
+      "grid_provisional": true,
+      "drivers": [
+        {
+          "code": "RUS",
+          "name": "George Russell",
+          "constructor": "Mercedes",
+          "grid": 1,
+          "line": "George Russell (Mercedes) starts 1st; Russell set no qualifying lap time. Russell is 4th in the championship with 264 points, with 3 wins. Last 3 races: finished 9th in the Las Vegas Grand Prix; finished 4th in the Brazilian Grand Prix; finished 6th in the Mexico City Grand Prix. From 1st on the grid in 2014 to 2025, drivers finished in the top three 81% of the time and won 54% of the time (251 starts). In 2026, Russell has out-qualified teammate Antonelli in 9 of 21 qualifying sessions and finished ahead in 6 of 21 races. Russell's Mercedes uses a Mercedes power unit. In qualifying, Russell was joint 10th fastest through the speed trap (320 km/h) and ranked 1st, 1st and 2nd in sectors one, two and three. At those circuits, Russell finished 4th in the Japanese Grand Prix, finished 4th in the Miami Grand Prix, finished 2nd in the Barcelona Grand Prix, finished 2nd in the British Grand Prix, retired in the Belgian Grand Prix, finished 7th in the Hungarian Grand Prix, finished 20th in the Bahrain Grand Prix in Malaysia, finished 9th in the Singapore Grand Prix and finished 8th in the United States Grand Prix, averaging 7 in the 8 races finished."
+        },
+        {
+          "code": "ANT",
+          "name": "Andrea Kimi Antonelli",
+          "constructor": "Mercedes",
+          "grid": 2,
+          "line": "Andrea Kimi Antonelli (Mercedes) starts 2nd; Antonelli set no qualifying lap time. Antonelli is 1st in the championship with 402 points, with 9 wins. Last 3 races: finished 4th in the Las Vegas Grand Prix; finished 5th in the Brazilian Grand Prix; finished 3rd in the Mexico City Grand Prix. From 2nd on the grid in 2014 to 2025, drivers finished in the top three 72% of the time and won 24% of the time (250 starts). In 2026, Antonelli has out-qualified teammate Russell in 12 of 21 qualifying sessions and finished ahead in 15 of 21 races. Antonelli's Mercedes uses a Mercedes power unit. In qualifying, Antonelli was 9th fastest through the speed trap (321 km/h) and ranked 2nd, 4th and 1st in sectors one, two and three. At those circuits, Antonelli finished 1st in the Japanese Grand Prix, finished 1st in the Miami Grand Prix, finished 16th in the Barcelona Grand Prix, finished 15th in the British Grand Prix, finished 1st in the Belgian Grand Prix, finished 3rd in the Hungarian Grand Prix, finished 2nd in the Bahrain Grand Prix in Malaysia, finished 3rd in the Singapore Grand Prix and finished 1st in the United States Grand Prix, averaging 4.8 in the 9 races finished."
+        },
+        {
+          "code": "NOR",
+          "name": "Lando Norris",
+          "constructor": "McLaren",
+          "grid": 3,
+          "line": "Lando Norris (McLaren) starts 3rd; Norris set no qualifying lap time. Norris is 5th in the championship with 264 points, with 3 wins. Last 3 races: finished 2nd in the Las Vegas Grand Prix; finished 1st in the Brazilian Grand Prix; finished 5th in the Mexico City Grand Prix. From 3rd on the grid in 2014 to 2025, drivers finished in the top three 55% of the time and won 11% of the time (251 starts). In 2026, Norris has out-qualified teammate Piastri in 14 of 21 qualifying sessions and finished ahead in 13 of 20 races, leaving out 1 race where neither was classified. Norris's McLaren uses a Mercedes power unit. In qualifying, Norris was joint 5th fastest through the speed trap (324 km/h) and ranked 3rd, 6th and 4th in sectors one, two and three. At those circuits, Norris finished 5th in the Japanese Grand Prix, finished 2nd in the Miami Grand Prix, finished 3rd in the Barcelona Grand Prix, finished 4th in the British Grand Prix, finished 7th in the Belgian Grand Prix, finished 1st in the Hungarian Grand Prix, finished 9th in the Bahrain Grand Prix in Malaysia, finished 4th in the Singapore Grand Prix and finished 5th in the United States Grand Prix, averaging 4.4 in the 9 races finished."
+        },
+        {
+          "code": "PIA",
+          "name": "Oscar Piastri",
+          "constructor": "McLaren",
+          "grid": 4,
+          "line": "Oscar Piastri (McLaren) starts 4th; Piastri set no qualifying lap time. Piastri is 7th in the championship with 167 points. Last 3 races: finished 3rd in the Las Vegas Grand Prix; finished 6th in the Brazilian Grand Prix; finished 13th in the Mexico City Grand Prix. From 4th on the grid in 2014 to 2025, drivers finished in the top three 34% of the time and won 4% of the time (252 starts). In 2026, Piastri has out-qualified teammate Norris in 7 of 21 qualifying sessions and finished ahead in 7 of 20 races, leaving out 1 race where neither was classified. Piastri's McLaren uses a Mercedes power unit. In qualifying, Piastri was joint 7th fastest through the speed trap (323 km/h) and ranked 5th, 5th and 3rd in sectors one, two and three. At those circuits, Piastri finished 2nd in the Japanese Grand Prix, finished 3rd in the Miami Grand Prix, finished 5th in the Barcelona Grand Prix, finished 11th in the British Grand Prix, finished 5th in the Belgian Grand Prix, retired in the Hungarian Grand Prix, finished 6th in the Bahrain Grand Prix in Malaysia, finished 5th in the Singapore Grand Prix and finished 7th in the United States Grand Prix, averaging 5.5 in the 8 races finished."
+        },
+        {
+          "code": "HAD",
+          "name": "Isack Hadjar",
+          "constructor": "Red Bull",
+          "grid": 5,
+          "line": "Isack Hadjar (Red Bull) starts 5th; Hadjar set no qualifying lap time. Hadjar is 8th in the championship with 122 points. Last 3 races: finished 15th in the Las Vegas Grand Prix; finished 3rd in the Brazilian Grand Prix; finished 9th in the Mexico City Grand Prix. From 5th on the grid in 2014 to 2025, drivers finished in the top three 17% of the time and won 2% of the time (252 starts). In 2026, Hadjar has out-qualified teammate Verstappen in 4 of 17 qualifying sessions and finished ahead in 3 of 18 races. Hadjar's Red Bull uses a Red Bull Ford power unit. In qualifying, Hadjar was joint 12th fastest through the speed trap (319 km/h) and ranked 6th, 3rd and joint 6th in sectors one, two and three. At those circuits, Hadjar finished 12th in the Japanese Grand Prix, retired in the Miami Grand Prix, finished 6th in the Barcelona Grand Prix, finished 5th in the British Grand Prix, finished 6th in the Belgian Grand Prix, finished 6th in the Hungarian Grand Prix, finished 5th in the Bahrain Grand Prix in Malaysia, finished 10th in the Singapore Grand Prix and finished 6th in the United States Grand Prix, averaging 7 in the 8 races finished."
+        },
+        {
+          "code": "VER",
+          "name": "Max Verstappen",
+          "constructor": "Red Bull",
+          "grid": 6,
+          "line": "Max Verstappen (Red Bull) starts 6th; Verstappen set no qualifying lap time. Verstappen is 2nd in the championship with 304 points, with 4 wins. Last 3 races: finished 1st in the Las Vegas Grand Prix; finished 2nd in the Brazilian Grand Prix; finished 1st in the Mexico City Grand Prix. From 6th on the grid in 2014 to 2025, drivers finished in the top three 13% of the time and won 3% of the time (252 starts). In 2026, Verstappen has out-qualified teammate Hadjar in 13 of 17 qualifying sessions and finished ahead in 15 of 18 races. Verstappen's Red Bull uses a Red Bull Ford power unit. In qualifying, Verstappen was joint 12th fastest through the speed trap (319 km/h) and ranked 4th, 2nd and 5th in sectors one, two and three. At those circuits, Verstappen finished 8th in the Japanese Grand Prix, finished 5th in the Miami Grand Prix, finished 4th in the Barcelona Grand Prix, finished 20th in the British Grand Prix, finished 3rd in the Belgian Grand Prix, finished 2nd in the Hungarian Grand Prix, finished 1st in the Bahrain Grand Prix in Malaysia, finished 1st in the Singapore Grand Prix and finished 3rd in the United States Grand Prix, averaging 5.2 in the 9 races finished."
+        },
+        {
+          "code": "LEC",
+          "name": "Charles Leclerc",
+          "constructor": "Ferrari",
+          "grid": 7,
+          "line": "Charles Leclerc (Ferrari) starts 7th; Leclerc set no qualifying lap time. Leclerc is 6th in the championship with 250 points, with 1 win. Last 3 races: finished 10th in the Las Vegas Grand Prix; finished 8th in the Brazilian Grand Prix; finished 4th in the Mexico City Grand Prix. From 7th on the grid in 2014 to 2025, drivers finished in the top three 7% of the time and won 0% of the time (249 starts). In 2026, Leclerc has out-qualified teammate Hamilton in 12 of 21 qualifying sessions and finished ahead in 10 of 21 races. Leclerc's Ferrari uses a Ferrari power unit. In qualifying, Leclerc was joint 12th fastest through the speed trap (319 km/h) and ranked 8th, 9th and joint 6th in sectors one, two and three. At those circuits, Leclerc finished 3rd in the Japanese Grand Prix, finished 8th in the Miami Grand Prix, finished 15th in the Barcelona Grand Prix, finished 1st in the British Grand Prix, finished 2nd in the Belgian Grand Prix, finished 4th in the Hungarian Grand Prix, finished 4th in the Bahrain Grand Prix in Malaysia, finished 2nd in the Singapore Grand Prix and finished 2nd in the United States Grand Prix, averaging 4.6 in the 9 races finished."
+        },
+        {
+          "code": "LIN",
+          "name": "Arvid Lindblad",
+          "constructor": "RB F1 Team",
+          "grid": 8,
+          "line": "Arvid Lindblad (RB F1 Team) starts 8th; Lindblad set no qualifying lap time. Lindblad is 11th in the championship with 38 points. Last 3 races: retired in the Las Vegas Grand Prix; finished 11th in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 8th on the grid in 2014 to 2025, drivers finished in the top three 3% of the time and won 0% of the time (251 starts). In 2026, Lindblad has out-qualified teammate Lawson in 8 of 18 qualifying sessions and finished ahead in 4 of 18 races. Lindblad's RB F1 Team uses a Red Bull Ford power unit. In qualifying, Lindblad was 20th fastest through the speed trap (314 km/h) and ranked 10th, 7th and 9th in sectors one, two and three. At those circuits, Lindblad finished 14th in the Japanese Grand Prix, finished 14th in the Miami Grand Prix, finished 9th in the Barcelona Grand Prix, finished 7th in the British Grand Prix, finished 9th in the Belgian Grand Prix, finished 10th in the Hungarian Grand Prix, finished 10th in the Bahrain Grand Prix in Malaysia, finished 15th in the Singapore Grand Prix and finished 12th in the United States Grand Prix, averaging 11.1 in the 9 races finished."
+        },
+        {
+          "code": "HAM",
+          "name": "Lewis Hamilton",
+          "constructor": "Ferrari",
+          "grid": 9,
+          "line": "Lewis Hamilton (Ferrari) starts 9th; Hamilton set no qualifying lap time. Hamilton is 3rd in the championship with 267 points, with 1 win. Last 3 races: finished 7th in the Las Vegas Grand Prix; finished 9th in the Brazilian Grand Prix; finished 2nd in the Mexico City Grand Prix. From 9th on the grid in 2014 to 2025, drivers finished in the top three 3% of the time and won 0% of the time (252 starts). In 2026, Hamilton has out-qualified teammate Leclerc in 9 of 21 qualifying sessions and finished ahead in 11 of 21 races. Hamilton's Ferrari uses a Ferrari power unit. In qualifying, Hamilton was joint 12th fastest through the speed trap (319 km/h) and ranked 9th, 10th and 8th in sectors one, two and three. At those circuits, Hamilton finished 6th in the Japanese Grand Prix, finished 6th in the Miami Grand Prix, finished 1st in the Barcelona Grand Prix, finished 3rd in the British Grand Prix, finished 4th in the Belgian Grand Prix, finished 5th in the Hungarian Grand Prix, finished 3rd in the Bahrain Grand Prix in Malaysia, finished 6th in the Singapore Grand Prix and finished 4th in the United States Grand Prix, averaging 4.2 in the 9 races finished."
+        },
+        {
+          "code": "LAW",
+          "name": "Liam Lawson",
+          "constructor": "RB F1 Team",
+          "grid": 10,
+          "line": "Liam Lawson (RB F1 Team) starts 10th; Lawson set no qualifying lap time. Lawson is 9th in the championship with 89 points. Last 3 races: finished 14th in the Las Vegas Grand Prix; finished 7th in the Brazilian Grand Prix; finished 7th in the Mexico City Grand Prix. From 10th on the grid in 2014 to 2025, drivers finished in the top three 4% of the time and won 2% of the time (250 starts). In 2026, Lawson has out-qualified teammate Lindblad in 10 of 18 qualifying sessions and finished ahead in 14 of 18 races. Lawson's RB F1 Team uses a Red Bull Ford power unit. In qualifying, Lawson was joint 21st fastest through the speed trap (313 km/h) and ranked 12th, 8th and 10th in sectors one, two and three. At those circuits, Lawson finished 9th in the Japanese Grand Prix, retired in the Miami Grand Prix, finished 8th in the Barcelona Grand Prix, finished 6th in the British Grand Prix, finished 12th in the Belgian Grand Prix, finished 8th in the Hungarian Grand Prix, finished 7th in the Bahrain Grand Prix in Malaysia, finished 7th in the Singapore Grand Prix and finished 9th in the United States Grand Prix, averaging 8.2 in the 8 races finished."
+        },
+        {
+          "code": "BEA",
+          "name": "Oliver Bearman",
+          "constructor": "Haas F1 Team",
+          "grid": 11,
+          "line": "Oliver Bearman (Haas F1 Team) starts 11th; Bearman set no qualifying lap time. Bearman is 13th in the championship with 23 points. Last 3 races: finished 13th in the Las Vegas Grand Prix; finished 17th in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 11th on the grid in 2014 to 2025, drivers finished in the top three 2% of the time and won 0% of the time (249 starts). In 2026, Bearman has out-qualified teammate Camara in 1 of 2 qualifying sessions and finished ahead in 2 of 2 races. Bearman's Haas F1 Team uses a Ferrari power unit. In qualifying, Bearman was joint 7th fastest through the speed trap (323 km/h) and ranked 7th, 13th and 12th in sectors one, two and three. At those circuits, Bearman retired in the Japanese Grand Prix, finished 11th in the Miami Grand Prix, finished 17th in the Barcelona Grand Prix, finished 12th in the British Grand Prix, finished 14th in the Belgian Grand Prix, finished 19th in the Hungarian Grand Prix, finished 14th in the Bahrain Grand Prix in Malaysia, finished 12th in the Singapore Grand Prix and retired in the United States Grand Prix, averaging 14.1 in the 7 races finished."
+        },
+        {
+          "code": "GAS",
+          "name": "Pierre Gasly",
+          "constructor": "Alpine F1 Team",
+          "grid": 12,
+          "line": "Pierre Gasly (Alpine F1 Team) starts 12th; Gasly set no qualifying lap time. Gasly is 10th in the championship with 52 points. Last 3 races: finished 5th in the Las Vegas Grand Prix; finished 14th in the Brazilian Grand Prix; finished 17th in the Mexico City Grand Prix. From 12th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (249 starts). In 2026, Gasly has out-qualified teammate Colapinto in 16 of 21 qualifying sessions and finished ahead in 12 of 20 races, leaving out 1 race where neither was classified. Gasly's Alpine F1 Team uses a Mercedes power unit. In qualifying, Gasly was 3rd fastest through the speed trap (328 km/h) and ranked 14th, 11th and 15th in sectors one, two and three. At those circuits, Gasly finished 7th in the Japanese Grand Prix, retired in the Miami Grand Prix, finished 7th in the Barcelona Grand Prix, finished 10th in the British Grand Prix, finished 11th in the Belgian Grand Prix, finished 12th in the Hungarian Grand Prix, finished 16th in the Bahrain Grand Prix in Malaysia, finished 11th in the Singapore Grand Prix and finished 10th in the United States Grand Prix, averaging 10.5 in the 8 races finished."
+        },
+        {
+          "code": "BOR",
+          "name": "Gabriel Bortoleto",
+          "constructor": "Audi",
+          "grid": 13,
+          "line": "Gabriel Bortoleto (Audi) starts 13th; Bortoleto set no qualifying lap time. Bortoleto is 14th in the championship with 14 points. Last 3 races: finished 12th in the Las Vegas Grand Prix; finished 16th in the Brazilian Grand Prix; finished 8th in the Mexico City Grand Prix. From 13th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (251 starts). In 2026, Bortoleto has out-qualified teammate Hülkenberg in 9 of 21 qualifying sessions and finished ahead in 9 of 21 races. Bortoleto's Audi uses a Audi power unit. In qualifying, Bortoleto was joint 5th fastest through the speed trap (324 km/h) and ranked 11th, 15th and 11th in sectors one, two and three. At those circuits, Bortoleto finished 13th in the Japanese Grand Prix, finished 12th in the Miami Grand Prix, finished 11th in the Barcelona Grand Prix, finished 8th in the British Grand Prix, finished 8th in the Belgian Grand Prix, finished 11th in the Hungarian Grand Prix, finished 18th in the Bahrain Grand Prix in Malaysia, retired in the Singapore Grand Prix and finished 13th in the United States Grand Prix, averaging 11.8 in the 8 races finished."
+        },
+        {
+          "code": "COL",
+          "name": "Franco Colapinto",
+          "constructor": "Alpine F1 Team",
+          "grid": 14,
+          "line": "Franco Colapinto (Alpine F1 Team) starts 14th; Colapinto set no qualifying lap time. Colapinto is 12th in the championship with 35 points. Last 3 races: finished 6th in the Las Vegas Grand Prix; finished 13th in the Brazilian Grand Prix; finished 15th in the Mexico City Grand Prix. From 14th on the grid in 2014 to 2025, drivers finished in the top three 2% of the time and won 1% of the time (251 starts). In 2026, Colapinto has out-qualified teammate Gasly in 5 of 21 qualifying sessions and finished ahead in 8 of 20 races, leaving out 1 race where neither was classified. Colapinto's Alpine F1 Team uses a Mercedes power unit. In qualifying, Colapinto was 4th fastest through the speed trap (326 km/h) and ranked 13th, 12th and 16th in sectors one, two and three. At those circuits, Colapinto finished 16th in the Japanese Grand Prix, finished 7th in the Miami Grand Prix, finished 10th in the Barcelona Grand Prix, finished 9th in the British Grand Prix, finished 10th in the Belgian Grand Prix, finished 15th in the Hungarian Grand Prix, finished 13th in the Bahrain Grand Prix in Malaysia, retired in the Singapore Grand Prix and retired in the United States Grand Prix, averaging 11.4 in the 7 races finished."
+        },
+        {
+          "code": "CAM",
+          "name": "Rafael Camara",
+          "constructor": "Haas F1 Team",
+          "grid": 15,
+          "line": "Rafael Camara (Haas F1 Team) starts 15th; Camara set no qualifying lap time. Camara has no championship points yet. Last 3 races: finished 16th in the Las Vegas Grand Prix; finished 20th in the Brazilian Grand Prix; did not race in the Mexico City Grand Prix. From 15th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (249 starts). In 2026, Camara has out-qualified teammate Bearman in 1 of 2 qualifying sessions and finished ahead in 0 of 2 races. Camara's Haas F1 Team uses a Ferrari power unit. In qualifying, Camara was joint 10th fastest through the speed trap (320 km/h) and ranked 15th, 19th and 14th in sectors one, two and three. Camara has not raced at those circuits this season."
+        },
+        {
+          "code": "HUL",
+          "name": "Nico Hülkenberg",
+          "constructor": "Audi",
+          "grid": 16,
+          "line": "Nico Hülkenberg (Audi) starts 16th; Hülkenberg set no qualifying lap time. Hülkenberg is 15th in the championship with 14 points. Last 3 races: finished 11th in the Las Vegas Grand Prix; finished 10th in the Brazilian Grand Prix; finished 14th in the Mexico City Grand Prix. From 16th on the grid in 2014 to 2025, drivers finished in the top three 0% of the time and won 0% of the time (251 starts). In 2026, Hülkenberg has out-qualified teammate Bortoleto in 12 of 21 qualifying sessions and finished ahead in 12 of 21 races. Hülkenberg's Audi uses a Audi power unit. In qualifying, Hülkenberg was 19th fastest through the speed trap (317 km/h) and ranked 16th, 14th and 13th in sectors one, two and three. At those circuits, Hülkenberg finished 11th in the Japanese Grand Prix, retired in the Miami Grand Prix, retired in the Barcelona Grand Prix, retired in the British Grand Prix, finished 13th in the Belgian Grand Prix, finished 9th in the Hungarian Grand Prix, finished 11th in the Bahrain Grand Prix in Malaysia, finished 8th in the Singapore Grand Prix and finished 11th in the United States Grand Prix, averaging 10.5 in the 6 races finished."
+        },
+        {
+          "code": "SAI",
+          "name": "Carlos Sainz",
+          "constructor": "Williams",
+          "grid": 17,
+          "line": "Carlos Sainz (Williams) starts 17th; Sainz set no qualifying lap time. Sainz is 16th in the championship with 11 points. Last 3 races: finished 8th in the Las Vegas Grand Prix; finished 19th in the Brazilian Grand Prix; finished 12th in the Mexico City Grand Prix. From 17th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (248 starts). In 2026, Sainz has out-qualified teammate Albon in 16 of 20 qualifying sessions and finished ahead in 12 of 21 races. Sainz's Williams uses a Mercedes power unit. In qualifying, Sainz was 2nd fastest through the speed trap (337 km/h) and ranked 17th, 18th and 17th in sectors one, two and three. At those circuits, Sainz finished 15th in the Japanese Grand Prix, finished 9th in the Miami Grand Prix, finished 12th in the Barcelona Grand Prix, finished 17th in the British Grand Prix, finished 16th in the Belgian Grand Prix, finished 18th in the Hungarian Grand Prix, finished 17th in the Bahrain Grand Prix in Malaysia, finished 14th in the Singapore Grand Prix and finished 18th in the United States Grand Prix, averaging 15.1 in the 9 races finished."
+        },
+        {
+          "code": "ALB",
+          "name": "Alexander Albon",
+          "constructor": "Williams",
+          "grid": 18,
+          "line": "Alexander Albon (Williams) starts 18th; Albon set no qualifying lap time. Albon is 19th in the championship with 5 points. Last 3 races: withdrew in the Las Vegas Grand Prix; finished 15th in the Brazilian Grand Prix; finished 11th in the Mexico City Grand Prix. From 18th on the grid in 2014 to 2025, drivers finished in the top three 0% of the time and won 0% of the time (244 starts). In 2026, Albon has out-qualified teammate Sainz in 4 of 20 qualifying sessions and finished ahead in 9 of 21 races. Albon's Williams uses a Mercedes power unit. In qualifying, Albon was the fastest through the speed trap (338 km/h) and ranked 18th, 17th and 18th in sectors one, two and three. At those circuits, Albon finished 20th in the Japanese Grand Prix, finished 10th in the Miami Grand Prix, retired in the Barcelona Grand Prix, retired in the British Grand Prix, finished 15th in the Belgian Grand Prix, finished 17th in the Hungarian Grand Prix, retired in the Bahrain Grand Prix in Malaysia, finished 18th in the Singapore Grand Prix and finished 17th in the United States Grand Prix, averaging 16.2 in the 6 races finished."
+        },
+        {
+          "code": "ALO",
+          "name": "Fernando Alonso",
+          "constructor": "Aston Martin",
+          "grid": 19,
+          "line": "Fernando Alonso (Aston Martin) starts 19th; Alonso set no qualifying lap time. Alonso is 18th in the championship with 7 points. Last 3 races: finished 19th in the Las Vegas Grand Prix; finished 12th in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 19th on the grid in 2014 to 2025, drivers finished in the top three 1% of the time and won 0% of the time (226 starts). In 2026, Alonso has out-qualified teammate Stroll in 17 of 19 qualifying sessions and finished ahead in 11 of 15 races, leaving out 6 races where neither was classified. Alonso's Aston Martin uses a Honda power unit. In qualifying, Alonso was joint 12th fastest through the speed trap (319 km/h) and ranked 19th, 16th and 19th in sectors one, two and three. At those circuits, Alonso finished 18th in the Japanese Grand Prix, finished 15th in the Miami Grand Prix, retired in the Barcelona Grand Prix, finished 18th in the British Grand Prix, finished 19th in the Belgian Grand Prix, finished 14th in the Hungarian Grand Prix, finished 8th in the Bahrain Grand Prix in Malaysia, finished 16th in the Singapore Grand Prix and finished 16th in the United States Grand Prix, averaging 15.5 in the 8 races finished."
+        },
+        {
+          "code": "STR",
+          "name": "Lance Stroll",
+          "constructor": "Aston Martin",
+          "grid": 20,
+          "line": "Lance Stroll (Aston Martin) starts 20th; Stroll set no qualifying lap time. Stroll has no championship points yet. Last 3 races: finished 17th in the Las Vegas Grand Prix; retired in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 20th on the grid in 2014 to 2025, drivers finished in the top three 2% of the time and won 0% of the time (170 starts). In 2026, Stroll has out-qualified teammate Alonso in 2 of 19 qualifying sessions and finished ahead in 4 of 15 races, leaving out 6 races where neither was classified. Stroll's Aston Martin uses a Honda power unit. In qualifying, Stroll was joint 21st fastest through the speed trap (313 km/h) and ranked 21st, 20th and 20th in sectors one, two and three. At those circuits, Stroll retired in the Japanese Grand Prix, finished 17th in the Miami Grand Prix, retired in the Barcelona Grand Prix, finished 19th in the British Grand Prix, retired in the Belgian Grand Prix, finished 13th in the Hungarian Grand Prix, finished 12th in the Bahrain Grand Prix in Malaysia, retired in the Singapore Grand Prix and finished 15th in the United States Grand Prix, averaging 15.2 in the 5 races finished."
+        },
+        {
+          "code": "BOT",
+          "name": "Valtteri Bottas",
+          "constructor": "Cadillac F1 Team",
+          "grid": 21,
+          "line": "Valtteri Bottas (Cadillac F1 Team) starts 21st; Bottas set no qualifying lap time. Bottas has no championship points yet. Last 3 races: finished 18th in the Las Vegas Grand Prix; withdrew in the Brazilian Grand Prix; retired in the Mexico City Grand Prix. From 21st on the grid in 2014 to 2025, drivers finished in the top three 3% of the time and won 0% of the time (35 starts). In 2026, Bottas has out-qualified teammate Pérez in 9 of 21 qualifying sessions and finished ahead in 5 of 19 races, leaving out 2 races where neither was classified. Bottas's Cadillac F1 Team uses a Ferrari power unit. In qualifying, Bottas was joint 12th fastest through the speed trap (319 km/h) and ranked 20th, 21st and 22nd in sectors one, two and three. At those circuits, Bottas finished 19th in the Japanese Grand Prix, finished 18th in the Miami Grand Prix, retired in the Barcelona Grand Prix, finished 16th in the British Grand Prix, finished 18th in the Belgian Grand Prix, retired in the Hungarian Grand Prix, retired in the Bahrain Grand Prix in Malaysia, finished 19th in the Singapore Grand Prix and retired in the United States Grand Prix, averaging 18 in the 5 races finished."
+        },
+        {
+          "code": "PER",
+          "name": "Sergio Pérez",
+          "constructor": "Cadillac F1 Team",
+          "grid": 22,
+          "line": "Sergio Pérez (Cadillac F1 Team) starts 22nd; Pérez set no qualifying lap time. Pérez has no championship points yet. Last 3 races: retired in the Las Vegas Grand Prix; finished 18th in the Brazilian Grand Prix; finished 16th in the Mexico City Grand Prix. From 22nd on the grid in 2014 to 2025, drivers finished in the top three 0% of the time and won 0% of the time (22 starts). In 2026, Pérez has out-qualified teammate Bottas in 12 of 21 qualifying sessions and finished ahead in 14 of 19 races, leaving out 2 races where neither was classified. Pérez's Cadillac F1 Team uses a Ferrari power unit. In qualifying, Pérez was joint 12th fastest through the speed trap (319 km/h) and ranked 22nd, 22nd and 21st in sectors one, two and three. At those circuits, Pérez finished 17th in the Japanese Grand Prix, finished 16th in the Miami Grand Prix, finished 14th in the Barcelona Grand Prix, finished 14th in the British Grand Prix, retired in the Belgian Grand Prix, retired in the Hungarian Grand Prix, finished 19th in the Bahrain Grand Prix in Malaysia, finished 17th in the Singapore Grand Prix and finished 19th in the United States Grand Prix, averaging 16.6 in the 7 races finished."
+        }
+      ],
+      "race_lines": [
+        "Race: the Qatar Grand Prix, round 22 of 23 in the 2026 season, at Lusail International Circuit (Lusail, Qatar).",
+        "The race starts at 16:00 UTC on 29 November 2026, with 22 drivers on the grid.",
+        "The grid is provisional: it is the qualifying order, and grid penalties announced after qualifying are not included.",
+        "The 2026 season is the first under new technical rules, so the historical rates below come from 2014 to 2025 and are only a rough guide.",
+        "This circuit has held 4 championship races, most recently in 2025.",
+        "Qualifying was dry (air 22 C, track 26 C).",
+        "Constructors' championship after round 21: 1st Mercedes 666 points; 2nd Ferrari 517 points; 3rd Red Bull 440 points; 4th McLaren 431 points; 5th RB F1 Team 114 points.",
+        "Power units this season, over 21 races: Mercedes (8 cars) has 15 wins and 34 podiums; Red Bull Ford (4 cars) has 4 wins and 16 podiums; Ferrari (6 cars) has 2 wins and 13 podiums; Audi (2 cars) has 0 wins and 0 podiums; Honda (2 cars) has 0 wins and 0 podiums.",
+        "Speed-trap and sector rankings from qualifying are a rough proxy for straight-line speed and cornering; they are not aero measurements.",
+        "Fastest through the qualifying speed trap: Albon 338 km/h, Sainz 337 km/h, Gasly 328 km/h.",
+        "This circuit is classed as having high-speed corners and hot race conditions (this project's own classification). Earlier races this season at circuits sharing a trait: Japanese Grand Prix (high-speed corners), Miami Grand Prix (hot), Barcelona Grand Prix (high-speed corners), British Grand Prix (high-speed corners), Belgian Grand Prix (high-speed corners), Hungarian Grand Prix (hot), Bahrain Grand Prix in Malaysia (high-speed corners, hot), Singapore Grand Prix (hot), United States Grand Prix (high-speed corners)."
+      ]
+    },
+    "notes": []
+  }
+}
