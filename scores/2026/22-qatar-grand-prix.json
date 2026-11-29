@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "round": 22,
+  "kind": "live",
+  "scored_at": "2026-11-29T19:32:09.256624Z",
+  "prediction": "predictions/2026/22-qatar-grand-prix.json",
+  "result": {
+    "winner": "ANT",
+    "podium": [
+      "ANT",
+      "RUS",
+      "PIA"
+    ],
+    "finish": {
+      "ANT": "1",
+      "RUS": "2",
+      "PIA": "3",
+      "VER": "4",
+      "NOR": "5",
+      "HAM": "6",
+      "LEC": "7",
+      "HAD": "8",
+      "LAW": "9",
+      "BOR": "10",
+      "BEA": "11",
+      "HUL": "12",
+      "COL": "13",
+      "GAS": "14",
+      "SAI": "15",
+      "CAM": "16",
+      "ALB": "17",
+      "PER": "18",
+      "BOT": "19",
+      "ALO": "R",
+      "STR": "R",
+      "LIN": "R"
+    }
+  },
+  "chaos": {
+    "actual": 1,
+    "reason": "3 retirements and 5 lead changes"
+  },
+  "scores": {
+    "jev": {
+      "podium_brier": 0.07040909090909092,
+      "winner_log_loss": 0.13926206733350766,
+      "winner_hit": true,
+      "podium_pick": [
+        "ANT",
+        "NOR",
+        "VER"
+      ],
+      "podium_hits": 1,
+      "chaos_error": 0.71
+    },
+    "grid": {
+      "podium_brier": 0.041265439879874105,
+      "winner_log_loss": 1.4486327952270268,
+      "winner_hit": false,
+      "podium_pick": [
+        "RUS",
+        "ANT",
+        "NOR"
+      ],
+      "podium_hits": 2,
+      "chaos_error": null
+    },
+    "form": {
+      "podium_brier": 0.13808344290007513,
+      "winner_log_loss": 4.481117537318112,
+      "winner_hit": false,
+      "podium_pick": [
+        "VER",
+        "NOR",
+        "ANT"
+      ],
+      "podium_hits": 1,
+      "chaos_error": null
+    }
+  },
+  "details": {
+    "chaos_inputs": {
+      "safety_cars": 0,
+      "virtual_safety_cars": 0,
+      "red_flags": 0,
+      "first_lap_yellow_or_vsc": false,
+      "retirements": 3,
+      "lead_changes": 5,
+      "wet": false,
+      "podium_from_top_six": true
+    },
+    "lights_out": "2026-11-29T16:03:33.495000+00:00",
+    "podium_sum": 2.98,
+    "win_above_podium": [
+      "ANT"
+    ],
+    "baselines": {
+      "grid": "top-three and win rates by starting slot, f1db v2026.15.1, 2014 to 2025",
+      "form": "last 3 races, smoothed with one pseudo-race at the average"
+    },
+    "unscored_finishers": []
+  }
+}
