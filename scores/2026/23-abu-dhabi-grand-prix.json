@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "season": 2026,
+  "round": 23,
+  "kind": "live",
+  "scored_at": "2026-12-07T00:36:32.681960Z",
+  "prediction": "predictions/2026/23-abu-dhabi-grand-prix.json",
+  "result": {
+    "winner": "VER",
+    "podium": [
+      "VER",
+      "PIA",
+      "ANT"
+    ],
+    "finish": {
+      "VER": "1",
+      "PIA": "2",
+      "ANT": "3",
+      "RUS": "4",
+      "NOR": "5",
+      "HAM": "6",
+      "LEC": "7",
+      "HAD": "8",
+      "GAS": "9",
+      "BEA": "10",
+      "COL": "11",
+      "HUL": "12",
+      "LAW": "13",
+      "SAI": "14",
+      "CAM": "15",
+      "ALO": "16",
+      "ALB": "17",
+      "STR": "18",
+      "PER": "19",
+      "BOR": "R",
+      "BOT": "R",
+      "LIN": "R"
+    }
+  },
+  "chaos": {
+    "actual": 2,
+    "reason": "a first-lap yellow or virtual safety car"
+  },
+  "scores": {
+    "jev": {
+      "podium_brier": 0.06686818181818181,
+      "winner_log_loss": 3.506557897319982,
+      "winner_hit": false,
+      "podium_pick": [
+        "ANT",
+        "VER",
+        "HAD"
+      ],
+      "podium_hits": 2,
+      "chaos_error": 0.69
+    },
+    "grid": {
+      "podium_brier": 0.10000019781781931,
+      "winner_log_loss": 3.2315533157878775,
+      "winner_hit": false,
+      "podium_pick": [
+        "HAD",
+        "ANT",
+        "RUS"
+      ],
+      "podium_hits": 1,
+      "chaos_error": null
+    },
+    "form": {
+      "podium_brier": 0.06417871900826447,
+      "winner_log_loss": 1.3418425985490567,
+      "winner_hit": false,
+      "podium_pick": [
+        "VER",
+        "PIA",
+        "NOR"
+      ],
+      "podium_hits": 2,
+      "chaos_error": null
+    }
+  },
+  "details": {
+    "chaos_inputs": {
+      "safety_cars": 0,
+      "virtual_safety_cars": 0,
+      "red_flags": 0,
+      "first_lap_yellow_or_vsc": true,
+      "retirements": 3,
+      "lead_changes": 7,
+      "wet": false,
+      "podium_from_top_six": true
+    },
+    "lights_out": "2026-12-06T13:03:31.436000+00:00",
+    "podium_sum": 3.15,
+    "win_above_podium": [],
+    "baselines": {
+      "grid": "top-three and win rates by starting slot, f1db v2026.15.1, 2014 to 2025",
+      "form": "last 3 races, smoothed with one pseudo-race at the average"
+    },
+    "unscored_finishers": []
+  }
+}
